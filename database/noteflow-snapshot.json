@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T13:15:04.579Z",
+  "exportedAt": "2026-12-01T13:15:25.759Z",
   "notes": [
     {
       "id": "note_34d6cfd5f38245a5",
@@ -105,6 +105,82 @@
   "folders": [],
   "images": [
     {
+      "id": "img_368120c1d65a46bf",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161489.png",
+      "title": "1000161489",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/png",
+      "format": "PNG",
+      "width": 1124,
+      "height": 1675,
+      "sizeBytes": 3181855,
+      "storagePath": "github:media/img_368120c1d65a46bf.png",
+      "uploadStatus": "uploading",
+      "createdAt": 1796130909711,
+      "updatedAt": 1796130909711,
+      "deletedAt": null
+    },
+    {
+      "id": "img_57c0740a079747d7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161486.png",
+      "title": "1000161486",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/png",
+      "format": "PNG",
+      "width": 1333,
+      "height": 1785,
+      "sizeBytes": 3272282,
+      "storagePath": "github:media/img_57c0740a079747d7.png",
+      "uploadStatus": "uploading",
+      "createdAt": 1796130910530,
+      "updatedAt": 1796130910530,
+      "deletedAt": null
+    },
+    {
+      "id": "img_5cd1d21640644ece",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161490.png",
+      "title": "1000161490",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/png",
+      "format": "PNG",
+      "width": 1167,
+      "height": 1739,
+      "sizeBytes": 3076478,
+      "storagePath": "github:media/img_5cd1d21640644ece.png",
+      "uploadStatus": "uploaded",
+      "createdAt": 1796130910013,
+      "updatedAt": 1796130910013,
+      "deletedAt": null
+    },
+    {
+      "id": "img_62ef569f5f3f478c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161488.png",
+      "title": "1000161488",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/png",
+      "format": "PNG",
+      "width": 1619,
+      "height": 1215,
+      "sizeBytes": 3142562,
+      "storagePath": "github:media/img_62ef569f5f3f478c.png",
+      "uploadStatus": "uploaded",
+      "createdAt": 1796130909417,
+      "updatedAt": 1796130909417,
+      "deletedAt": null
+    },
+    {
       "id": "img_891f2dfcdf8448e4",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161495.jpg",
@@ -141,6 +217,25 @@
       "createdAt": 1796130892208,
       "updatedAt": 1796130892208,
       "deletedAt": null
+    },
+    {
+      "id": "img_f3fddefcc6fe4721",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161485.png",
+      "title": "1000161485",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/png",
+      "format": "PNG",
+      "width": 1333,
+      "height": 1785,
+      "sizeBytes": 3272282,
+      "storagePath": "github:media/img_f3fddefcc6fe4721.png",
+      "uploadStatus": "uploading",
+      "createdAt": 1796130910278,
+      "updatedAt": 1796130910278,
+      "deletedAt": null
     }
   ],
   "tags": [],
@@ -171,6 +266,26 @@
     "updatedAt": 1796127096987
   },
   "mediaIndex": {
+    "img_368120c1d65a46bf": {
+      "path": "media/img_368120c1d65a46bf.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3181855
+    },
+    "img_57c0740a079747d7": {
+      "path": "media/img_57c0740a079747d7.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3272282
+    },
+    "img_5cd1d21640644ece": {
+      "path": "media/img_5cd1d21640644ece.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3076478
+    },
+    "img_62ef569f5f3f478c": {
+      "path": "media/img_62ef569f5f3f478c.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3142562
+    },
     "img_891f2dfcdf8448e4": {
       "path": "media/img_891f2dfcdf8448e4.jpg",
       "mimeType": "image/jpeg",
@@ -178,6 +293,11 @@
     },
     "img_a606ea637e004623": {
       "path": "media/img_a606ea637e004623.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3272282
+    },
+    "img_f3fddefcc6fe4721": {
+      "path": "media/img_f3fddefcc6fe4721.png",
       "mimeType": "image/png",
       "sizeBytes": 3272282
     }
