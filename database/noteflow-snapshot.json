@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T13:13:50.443Z",
+  "exportedAt": "2026-12-01T13:13:59.769Z",
   "notes": [
     {
       "id": "note_34d6cfd5f38245a5",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
-      "title": "",
+      "title": "Nevada",
       "description": "",
       "tags": [],
       "isFavorite": false,
@@ -16,8 +16,21 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796130826498,
-      "updatedAt": 1796130826498,
-      "deletedAt": null
+      "updatedAt": 1796130835860,
+      "deletedAt": null,
+      "photoExportPreset": {
+        "fileNamePattern": "",
+        "format": "original",
+        "resizeMode": "original",
+        "customWidth": null,
+        "customHeight": null,
+        "lockAspectRatio": true,
+        "scalePercent": 100,
+        "targetSizeValue": null,
+        "targetSizeUnit": "KB",
+        "includeMetadata": true,
+        "customMetadata": null
+      }
     }
   ],
   "contentBlocks": [
@@ -31,7 +44,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130826498,
-      "updatedAt": 1796130826498
+      "updatedAt": 1796130835860
     }
   ],
   "folders": [],
