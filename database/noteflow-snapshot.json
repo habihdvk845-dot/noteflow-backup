@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T13:25:25.341Z",
+  "exportedAt": "2026-12-01T16:01:37.396Z",
   "notes": [
     {
       "id": "note_34d6cfd5f38245a5",
@@ -16,8 +16,8 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796130826498,
-      "updatedAt": 1796131521292,
-      "deletedAt": null,
+      "updatedAt": 1796140893093,
+      "deletedAt": 1796140893093,
       "photoExportPreset": {
         "fileNamePattern": "",
         "format": "image/webp",
@@ -54,7 +54,7 @@
       "imageHeight": 1215,
       "isMarked": false,
       "createdAt": 1796130910538,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_2e2da1eba474482e",
@@ -66,7 +66,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130840234,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_46bc209a956248f0",
@@ -81,7 +81,7 @@
       "imageHeight": 1739,
       "isMarked": false,
       "createdAt": 1796130910538,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_48aadae87e3d47f2",
@@ -96,7 +96,7 @@
       "imageHeight": 1675,
       "isMarked": false,
       "createdAt": 1796130910538,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_80e50717bf4b4a57",
@@ -111,7 +111,7 @@
       "imageHeight": 1193,
       "isMarked": false,
       "createdAt": 1796130840233,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_9f5e9b4e72c44a1e",
@@ -126,7 +126,7 @@
       "imageHeight": 1785,
       "isMarked": false,
       "createdAt": 1796130910538,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_aabe6f584fed414b",
@@ -138,7 +138,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130892233,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_eaf6561ede6c4877",
@@ -150,7 +150,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130826498,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_f2ce3c4fcf02475d",
@@ -165,7 +165,7 @@
       "imageHeight": 1785,
       "isMarked": false,
       "createdAt": 1796130892232,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     },
     {
       "id": "blk_fdd2ba2f827643bf",
@@ -177,7 +177,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130910539,
-      "updatedAt": 1796131521292
+      "updatedAt": 1796140893093
     }
   ],
   "folders": [],
@@ -340,8 +340,8 @@
     "githubAutoBackupOnStartup": false,
     "githubBackupDisconnected": false,
     "language": "en",
-    "createdAt": 1796127092762,
-    "updatedAt": 1796131453119
+    "createdAt": 1796127069988,
+    "updatedAt": 1796140868935
   },
   "mediaIndex": {
     "img_368120c1d65a46bf": {
