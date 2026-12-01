@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "savedAt": "2026-12-01T13:14:57.273Z",
+  "savedAt": "2026-12-01T13:15:02.663Z",
   "note": {
     "id": "note_34d6cfd5f38245a5",
     "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -15,7 +15,7 @@
     "syncStatus": "synced",
     "noteDate": "2026-12-01",
     "createdAt": 1796130826498,
-    "updatedAt": 1796130895243,
+    "updatedAt": 1796130898550,
     "deletedAt": null,
     "photoExportPreset": {
       "fileNamePattern": "",
@@ -43,7 +43,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130826498,
-      "updatedAt": 1796130895243
+      "updatedAt": 1796130898550
     },
     {
       "id": "blk_80e50717bf4b4a57",
@@ -58,7 +58,7 @@
       "imageHeight": 1193,
       "isMarked": false,
       "createdAt": 1796130840233,
-      "updatedAt": 1796130895243
+      "updatedAt": 1796130898550
     },
     {
       "id": "blk_2e2da1eba474482e",
@@ -70,7 +70,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130840234,
-      "updatedAt": 1796130895243
+      "updatedAt": 1796130898550
     },
     {
       "id": "blk_f2ce3c4fcf02475d",
@@ -85,7 +85,7 @@
       "imageHeight": 1785,
       "isMarked": false,
       "createdAt": 1796130892232,
-      "updatedAt": 1796130895243
+      "updatedAt": 1796130898550
     },
     {
       "id": "blk_aabe6f584fed414b",
@@ -93,11 +93,11 @@
       "noteId": "note_34d6cfd5f38245a5",
       "type": "text",
       "order": 4,
-      "content": "",
+      "content": "Nevada Man Buried Above Ground in 1945 in Case He Woke Up Is Now Missing<br>VIRGINIA CITY, NEVADA - Authorities in Storey County are investigating after the remains of a Comstock Lode prospector who died in 1945 and specifically requested an above-ground burial in case he ever woke back up have vanished from historic Silver Terrace Cemetery. According to local archives, the man was deeply afraid of being buried alive and left unusually detailed instructions for his final resting place. Instead of a traditional grave in the rocky Virginia Range foothills, his family placed his body inside a specially constructed above-ground concrete sarcophagus.<br>The structure included ventilation openings, an interior release latch, and enough room for the man to sit upright if necessary. He also reportedly requested that a small canteen of desert water be placed inside. For more than 80 years, the sarcophagus sat undisturbed overlooking Virginia City. Earlier this month, weathering and deterioration prompted preservation crews to open the vault so the remains could be transferred and repairs made. It was completely empty.<br>Investigators found no human remains inside. Even stranger, officials say there are no obvious signs the heavy concrete lid was forced open from the outside. The interior release latch was found unlocked. Historic photographs confirm the funeral took place on the Comstock hillside in 1945, and Storey County records indicate his body was sealed inside the structure.<br>Authorities are now reviewing old mining town records and searching the surrounding sagebrush hills for evidence that the remains may have been moved sometime during the past eight decades. So far, nothing has been found. Officials have asked anyone with information to come forward. Relatives specifically asked investigators to check whether his canteen of water was gone. It was.",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130892233,
-      "updatedAt": 1796130895243
+      "updatedAt": 1796130898550
     }
   ]
 }
