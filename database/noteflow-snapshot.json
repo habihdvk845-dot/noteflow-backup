@@ -1,13 +1,14 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:05:05.851Z",
+  "exportedAt": "2026-12-01T16:05:22.855Z",
   "notes": [
     {
       "id": "note_36de1e288d82453f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
-      "title": "",
+      "title": "Untitled Note",
       "description": "",
+      "folderId": "fld_86b3459329f34213",
       "tags": [],
       "isFavorite": false,
       "isArchived": false,
@@ -16,8 +17,21 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796141101633,
-      "updatedAt": 1796141101633,
-      "deletedAt": null
+      "updatedAt": 1796141118820,
+      "deletedAt": null,
+      "photoExportPreset": {
+        "fileNamePattern": "",
+        "format": "original",
+        "resizeMode": "original",
+        "customWidth": null,
+        "customHeight": null,
+        "lockAspectRatio": true,
+        "scalePercent": 100,
+        "targetSizeValue": null,
+        "targetSizeUnit": "KB",
+        "includeMetadata": true,
+        "customMetadata": null
+      }
     }
   ],
   "contentBlocks": [
@@ -31,7 +45,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796141101633
+      "updatedAt": 1796141118820
     }
   ],
   "folders": [
