@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T13:13:59.769Z",
+  "exportedAt": "2026-12-01T13:14:05.509Z",
   "notes": [
     {
       "id": "note_34d6cfd5f38245a5",
@@ -48,7 +48,27 @@
     }
   ],
   "folders": [],
-  "images": [],
+  "images": [
+    {
+      "id": "img_891f2dfcdf8448e4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161495.jpg",
+      "title": "1000161495",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "mimeType": "image/jpeg",
+      "format": "JPEG",
+      "width": 1988,
+      "height": 1193,
+      "sizeBytes": 263558,
+      "storagePath": "github:media/img_891f2dfcdf8448e4.jpg",
+      "uploadStatus": "uploaded",
+      "createdAt": 1796130840224,
+      "updatedAt": 1796130840224,
+      "deletedAt": null
+    }
+  ],
   "tags": [],
   "settings": {
     "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -76,5 +96,11 @@
     "createdAt": 1796127092762,
     "updatedAt": 1796127096987
   },
-  "mediaIndex": {}
+  "mediaIndex": {
+    "img_891f2dfcdf8448e4": {
+      "path": "media/img_891f2dfcdf8448e4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 263558
+    }
+  }
 }
