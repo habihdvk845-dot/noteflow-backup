@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:02:52.208Z",
+  "exportedAt": "2026-12-01T16:03:09.733Z",
   "notes": [],
   "contentBlocks": [],
   "folders": [
@@ -14,6 +14,17 @@
       "order": 2,
       "createdAt": 1796140970154,
       "updatedAt": 1796140970154,
+      "deletedAt": null
+    },
+    {
+      "id": "fld_6e2c620ac2424381",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "name": "North Carolina",
+      "color": "violet",
+      "icon": "Lightbulb",
+      "order": 3,
+      "createdAt": 1796140987706,
+      "updatedAt": 1796140987706,
       "deletedAt": null
     },
     {
