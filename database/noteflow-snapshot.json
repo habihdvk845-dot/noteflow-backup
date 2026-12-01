@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:02:29.860Z",
+  "exportedAt": "2026-12-01T16:02:40.334Z",
   "notes": [],
   "contentBlocks": [],
   "folders": [
@@ -14,6 +14,17 @@
       "order": 0,
       "createdAt": 1796140947832,
       "updatedAt": 1796140947832,
+      "deletedAt": null
+    },
+    {
+      "id": "fld_e63776bb871a46b1",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "name": "California",
+      "color": "sky",
+      "icon": "Briefcase",
+      "order": 1,
+      "createdAt": 1796140958278,
+      "updatedAt": 1796140958278,
       "deletedAt": null
     }
   ],
