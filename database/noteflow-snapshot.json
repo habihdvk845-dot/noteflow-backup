@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T13:14:54.288Z",
+  "exportedAt": "2026-12-01T13:14:58.951Z",
   "notes": [
     {
       "id": "note_34d6cfd5f38245a5",
@@ -11,12 +11,12 @@
       "tags": [],
       "isFavorite": false,
       "isArchived": false,
-      "imageCount": 1,
-      "textCount": 2,
+      "imageCount": 2,
+      "textCount": 3,
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796130826498,
-      "updatedAt": 1796130882760,
+      "updatedAt": 1796130895243,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "",
@@ -45,7 +45,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130840234,
-      "updatedAt": 1796130882760
+      "updatedAt": 1796130895243
     },
     {
       "id": "blk_80e50717bf4b4a57",
@@ -60,7 +60,19 @@
       "imageHeight": 1193,
       "isMarked": false,
       "createdAt": 1796130840233,
-      "updatedAt": 1796130882760
+      "updatedAt": 1796130895243
+    },
+    {
+      "id": "blk_aabe6f584fed414b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_34d6cfd5f38245a5",
+      "type": "text",
+      "order": 4,
+      "content": "",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796130892233,
+      "updatedAt": 1796130895243
     },
     {
       "id": "blk_eaf6561ede6c4877",
@@ -72,7 +84,22 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796130826498,
-      "updatedAt": 1796130882760
+      "updatedAt": 1796130895243
+    },
+    {
+      "id": "blk_f2ce3c4fcf02475d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_34d6cfd5f38245a5",
+      "type": "image",
+      "order": 3,
+      "content": "",
+      "imageId": "img_a606ea637e004623",
+      "imageCaption": "",
+      "imageWidth": 1333,
+      "imageHeight": 1785,
+      "isMarked": false,
+      "createdAt": 1796130892232,
+      "updatedAt": 1796130895243
     }
   ],
   "folders": [],
