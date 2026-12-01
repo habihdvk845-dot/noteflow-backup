@@ -1,10 +1,22 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:01:49.035Z",
+  "exportedAt": "2026-12-01T16:02:29.860Z",
   "notes": [],
   "contentBlocks": [],
-  "folders": [],
+  "folders": [
+    {
+      "id": "fld_86b3459329f34213",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "name": "Nevada",
+      "color": "sage",
+      "icon": "Folder",
+      "order": 0,
+      "createdAt": 1796140947832,
+      "updatedAt": 1796140947832,
+      "deletedAt": null
+    }
+  ],
   "images": [
     {
       "id": "img_368120c1d65a46bf",
