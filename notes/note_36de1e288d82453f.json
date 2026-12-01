@@ -1,0 +1,35 @@
+{
+  "version": "1.1",
+  "app": "NoteFlow – Smart Notebook",
+  "savedAt": "2026-12-01T16:05:03.738Z",
+  "note": {
+    "id": "note_36de1e288d82453f",
+    "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+    "title": "",
+    "description": "",
+    "tags": [],
+    "isFavorite": false,
+    "isArchived": false,
+    "imageCount": 0,
+    "textCount": 1,
+    "syncStatus": "synced",
+    "noteDate": "2026-12-01",
+    "createdAt": 1796141101633,
+    "updatedAt": 1796141101633,
+    "deletedAt": null
+  },
+  "blocks": [
+    {
+      "id": "blk_6e3e1c966eb944e7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_36de1e288d82453f",
+      "type": "text",
+      "order": 0,
+      "content": "",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796141101633,
+      "updatedAt": 1796141101633
+    }
+  ]
+}
