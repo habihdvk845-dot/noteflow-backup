@@ -1,10 +1,21 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:02:40.334Z",
+  "exportedAt": "2026-12-01T16:02:52.208Z",
   "notes": [],
   "contentBlocks": [],
   "folders": [
+    {
+      "id": "fld_13ae145c5c384869",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "name": "South Carolina",
+      "color": "amber",
+      "icon": "Plane",
+      "order": 2,
+      "createdAt": 1796140970154,
+      "updatedAt": 1796140970154,
+      "deletedAt": null
+    },
     {
       "id": "fld_86b3459329f34213",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
