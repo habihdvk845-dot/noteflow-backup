@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-01T16:06:02.069Z",
+  "exportedAt": "2026-12-02T00:13:14.798Z",
   "notes": [
     {
       "id": "note_36de1e288d82453f",
@@ -17,7 +17,7 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796141101633,
-      "updatedAt": 1796141157815,
+      "updatedAt": 1796141211787,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "",
@@ -45,7 +45,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796141157815
+      "updatedAt": 1796141211787
     }
   ],
   "folders": [
@@ -120,7 +120,7 @@
     "githubBackupDisconnected": false,
     "language": "en",
     "createdAt": 1796127069988,
-    "updatedAt": 1796140868935
+    "updatedAt": 1796170392560
   },
   "mediaIndex": {}
 }
