@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-02T00:13:14.798Z",
+  "exportedAt": "2026-12-02T04:59:47.656Z",
   "notes": [
     {
       "id": "note_36de1e288d82453f",
@@ -17,7 +17,7 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796141101633,
-      "updatedAt": 1796141211787,
+      "updatedAt": 1796187577869,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "",
@@ -45,7 +45,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796141211787
+      "updatedAt": 1796187577869
     }
   ],
   "folders": [
@@ -94,7 +94,28 @@
       "deletedAt": null
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "img_06bccaeeb6454a83",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161521.webp",
+      "title": "1000161521",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "folderId": "fld_86b3459329f34213",
+      "mimeType": "image/webp",
+      "format": "WEBP",
+      "width": 1208,
+      "height": 1800,
+      "sizeBytes": 505542,
+      "storagePath": "github:media/img_06bccaeeb6454a83.webp",
+      "uploadStatus": "uploaded",
+      "createdAt": 1796187579507,
+      "updatedAt": 1796187579507,
+      "deletedAt": null
+    }
+  ],
   "tags": [],
   "settings": {
     "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -112,15 +133,21 @@
     "defaultExportQuality": 85,
     "preserveOriginals": true,
     "confirmBeforeDelete": true,
-    "autoBackupEnabled": false,
+    "autoBackupEnabled": true,
     "backupFrequency": "daily",
-    "backupTime": "22:00",
+    "backupTime": "03:00",
     "backupIncludePhotos": true,
     "githubAutoBackupOnStartup": false,
     "githubBackupDisconnected": false,
     "language": "en",
     "createdAt": 1796127069988,
-    "updatedAt": 1796170392560
+    "updatedAt": 1796182905854
   },
-  "mediaIndex": {}
+  "mediaIndex": {
+    "img_06bccaeeb6454a83": {
+      "path": "media/img_06bccaeeb6454a83.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 505542
+    }
+  }
 }
