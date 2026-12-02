@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-02T05:25:22.955Z",
+  "exportedAt": "2026-12-02T05:31:33.125Z",
   "notes": [
     {
       "id": "note_36de1e288d82453f",
@@ -17,7 +17,7 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796141101633,
-      "updatedAt": 1796189119154,
+      "updatedAt": 1796189488231,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "gabi ",
@@ -52,7 +52,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796187579515,
-      "updatedAt": 1796189119154
+      "updatedAt": 1796189488231
     },
     {
       "id": "blk_6e3e1c966eb944e7",
@@ -64,7 +64,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796189119154
+      "updatedAt": 1796189488231
     },
     {
       "id": "blk_7a5eedfb739e417b",
@@ -76,7 +76,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796187597960,
-      "updatedAt": 1796189119154
+      "updatedAt": 1796189488231
     },
     {
       "id": "blk_7b019774ef694398",
@@ -91,7 +91,7 @@
       "imageHeight": 1800,
       "isMarked": false,
       "createdAt": 1796187579514,
-      "updatedAt": 1796189119154
+      "updatedAt": 1796189488231
     },
     {
       "id": "blk_8dd844fdc97f4350",
@@ -106,7 +106,7 @@
       "imageHeight": 1800,
       "isMarked": false,
       "createdAt": 1796187585173,
-      "updatedAt": 1796189119154
+      "updatedAt": 1796189488231
     }
   ],
   "folders": [
