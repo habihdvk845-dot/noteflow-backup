@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "savedAt": "2026-12-02T04:59:51.554Z",
+  "savedAt": "2026-12-02T05:00:03.805Z",
   "note": {
     "id": "note_36de1e288d82453f",
     "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -12,11 +12,11 @@
     "isFavorite": false,
     "isArchived": false,
     "imageCount": 2,
-    "textCount": 2,
+    "textCount": 3,
     "syncStatus": "synced",
     "noteDate": "2026-12-01",
     "createdAt": 1796141101633,
-    "updatedAt": 1796187588187,
+    "updatedAt": 1796187601730,
     "deletedAt": null,
     "photoExportPreset": {
       "fileNamePattern": "",
@@ -44,7 +44,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796187588187
+      "updatedAt": 1796187601730
     },
     {
       "id": "blk_7b019774ef694398",
@@ -59,14 +59,26 @@
       "imageHeight": 1800,
       "isMarked": false,
       "createdAt": 1796187579514,
-      "updatedAt": 1796187588187
+      "updatedAt": 1796187601730
+    },
+    {
+      "id": "blk_7a5eedfb739e417b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_36de1e288d82453f",
+      "type": "text",
+      "order": 2,
+      "content": "",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796187597960,
+      "updatedAt": 1796187601730
     },
     {
       "id": "blk_8dd844fdc97f4350",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_36de1e288d82453f",
       "type": "image",
-      "order": 2,
+      "order": 3,
       "content": "",
       "imageId": "img_3291faaa00844f76",
       "imageCaption": "",
@@ -74,19 +86,19 @@
       "imageHeight": 1800,
       "isMarked": false,
       "createdAt": 1796187585173,
-      "updatedAt": 1796187588187
+      "updatedAt": 1796187601730
     },
     {
       "id": "blk_5ed6ae3ba0194259",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_36de1e288d82453f",
       "type": "text",
-      "order": 3,
+      "order": 4,
       "content": "",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796187579515,
-      "updatedAt": 1796187588187
+      "updatedAt": 1796187601730
     }
   ]
 }
