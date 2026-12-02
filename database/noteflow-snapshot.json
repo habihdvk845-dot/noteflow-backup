@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-02T04:59:47.656Z",
+  "exportedAt": "2026-12-02T04:59:57.078Z",
   "notes": [
     {
       "id": "note_36de1e288d82453f",
@@ -12,12 +12,12 @@
       "tags": [],
       "isFavorite": false,
       "isArchived": false,
-      "imageCount": 0,
-      "textCount": 1,
+      "imageCount": 2,
+      "textCount": 2,
       "syncStatus": "synced",
       "noteDate": "2026-12-01",
       "createdAt": 1796141101633,
-      "updatedAt": 1796187577869,
+      "updatedAt": 1796187588187,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "",
@@ -31,10 +31,23 @@
         "targetSizeUnit": "KB",
         "includeMetadata": true,
         "customMetadata": null
-      }
+      },
+      "coverImageId": "img_06bccaeeb6454a83"
     }
   ],
   "contentBlocks": [
+    {
+      "id": "blk_5ed6ae3ba0194259",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_36de1e288d82453f",
+      "type": "text",
+      "order": 3,
+      "content": "",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796187579515,
+      "updatedAt": 1796187588187
+    },
     {
       "id": "blk_6e3e1c966eb944e7",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -45,7 +58,37 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796141101633,
-      "updatedAt": 1796187577869
+      "updatedAt": 1796187588187
+    },
+    {
+      "id": "blk_7b019774ef694398",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_36de1e288d82453f",
+      "type": "image",
+      "order": 1,
+      "content": "",
+      "imageId": "img_06bccaeeb6454a83",
+      "imageCaption": "",
+      "imageWidth": 1208,
+      "imageHeight": 1800,
+      "isMarked": false,
+      "createdAt": 1796187579514,
+      "updatedAt": 1796187588187
+    },
+    {
+      "id": "blk_8dd844fdc97f4350",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_36de1e288d82453f",
+      "type": "image",
+      "order": 2,
+      "content": "",
+      "imageId": "img_3291faaa00844f76",
+      "imageCaption": "",
+      "imageWidth": 1208,
+      "imageHeight": 1800,
+      "isMarked": false,
+      "createdAt": 1796187585173,
+      "updatedAt": 1796187588187
     }
   ],
   "folders": [
@@ -114,6 +157,26 @@
       "createdAt": 1796187579507,
       "updatedAt": 1796187579507,
       "deletedAt": null
+    },
+    {
+      "id": "img_3291faaa00844f76",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "1000161520.webp",
+      "title": "1000161520",
+      "description": "",
+      "category": "Personal",
+      "tags": [],
+      "folderId": "fld_86b3459329f34213",
+      "mimeType": "image/webp",
+      "format": "WEBP",
+      "width": 1208,
+      "height": 1800,
+      "sizeBytes": 541836,
+      "storagePath": "github:media/img_3291faaa00844f76.webp",
+      "uploadStatus": "uploaded",
+      "createdAt": 1796187585163,
+      "updatedAt": 1796187585163,
+      "deletedAt": null
     }
   ],
   "tags": [],
@@ -148,6 +211,11 @@
       "path": "media/img_06bccaeeb6454a83.webp",
       "mimeType": "image/webp",
       "sizeBytes": 505542
+    },
+    "img_3291faaa00844f76": {
+      "path": "media/img_3291faaa00844f76.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 541836
     }
   }
 }
