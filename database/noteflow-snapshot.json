@@ -1,24 +1,24 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-03T06:37:20.996Z",
+  "exportedAt": "2026-12-03T12:35:27.817Z",
   "notes": [
     {
       "id": "note_30c145f2b8f04b82",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
-      "title": "Nevada2/12/26",
+      "title": "Nevada2/12/26 ❤️",
       "description": "",
       "folderId": "fld_86b3459329f34213",
       "tags": [],
       "isFavorite": true,
       "isArchived": false,
       "imageCount": 22,
-      "textCount": 23,
+      "textCount": 22,
       "isDraft": false,
       "syncStatus": "synced",
       "noteDate": "2026-12-02",
       "createdAt": 1796206384280,
-      "updatedAt": 1796212399071,
+      "updatedAt": 1796293035760,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "Fiona Galladge",
@@ -48,31 +48,31 @@
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 32,
+      "order": 31,
       "content": "Nevada is dotted with dead malls like Primm Outlets, shuttered casinos, empty warehouses and massive asphalt lots sitting completely unused.Yet somehow, building new AI data centers from the Tahoe Reno Industrial Center to Las Vegas means bulldozing rural desert and federal land.Why are we tearing up untouched Nevada desert when we already have miles of abandoned infrastructure? Make it make sense",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207394196,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_12387a57c08b4e35",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 18,
+      "order": 17,
       "content": "Rescued big cats and wild horses in Nevada could soon have better places to live thanks to growing conservation partnerships across the Silver State.<br>Hundreds of Nevada mustangs gathered from overcrowded ranges spend months in temporary Bureau of Land Management holding corrals, while dozens of orphaned or confiscated mountain lions and big cats cannot survive back in the wild.<br>Now, Reno based Animal Ark Wildlife Sanctuary is working alongside Lake Tahoe Wildlife Care and conservation donors to expand natural habitats, nutrition, and on site veterinary care for non releasable wildlife.<br>Separate partnerships between Northern Nevada rescue groups like Hidden Valley Wild Horse Protection Fund and accredited sanctuaries aim to relocate displaced mustangs onto wide open sanctuary acreage.<br>These sanctuary programs provide natural high desert surroundings and lifelong care without commercial exploitation.<br>While habitat expansions and land agreements take time, both efforts aim to improve the long term welfare of rescued animals across Nevada.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207005371,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_12b11ab709f0472a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 13,
+      "order": 12,
       "content": "",
       "imageId": "img_ae30373ae442468f",
       "imageCaption": "",
@@ -80,14 +80,14 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796206964892,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_13fd38bf500c4f54",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 31,
+      "order": 30,
       "content": "",
       "imageId": "img_721a3e836a2c4a04",
       "imageCaption": "",
@@ -95,14 +95,14 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207394195,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_150820ac984b49a6",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 37,
+      "order": 36,
       "content": "",
       "imageId": "img_be64b17f9329485a",
       "imageCaption": "",
@@ -110,26 +110,26 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207539067,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_1bd9b163555d42fb",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 20,
+      "order": 19,
       "content": "Over 110 trucking schools SHUT DOWN nationwide, 160 more hit with removal notices, and Nevada CDL skills testers and training records are now under the microscope.<br>How many Silver State students paid $5,000 or more in tuition believing their school met federal and Nevada DMV standards?<br>How many walked out of a Las Vegas or Reno classroom thinking they were truly ready for the road?<br>We are not talking about handing somebody the keys to a golf cart.<br>We are talking about putting 80,000 POUNDS on I-80 over the Sierra or down I-15 into Las Vegas.<br>You need to read every road sign and weather warning.<br>Communicate clearly with Nevada Highway Patrol and dispatch.<br>Know your air brakes and equipment.<br>Follow federal and Nevada Commission on Postsecondary Education rules.<br>A Nevada Class A CDL should never be a participation trophy, and a training yard should never be a diploma factory.<br>Getting licensed in the Silver State should be an ACCOMPLISHMENT, not just a tuition receipt.<br>Is it time we hold every Nevada trucking school to the same high standards we demand from professional drivers?<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207050071,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_21a7759c392f4e0a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 3,
+      "order": 2,
       "content": "",
       "imageId": "img_9e789342b25f4478",
       "imageCaption": "",
@@ -137,38 +137,38 @@
       "imageHeight": 2390,
       "isMarked": false,
       "createdAt": 1796206466786,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_2228d35c038b4cb3",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 34,
+      "order": 33,
       "content": "North Virginia Street in Reno, NV. June 1977. I could bounce between eating at the Little Waldorf Saloon and Jimboy's Tacos for weeks!<br>Image credit - Special Collections and University Archives, University of Nevada, Reno. North Virginia Street businesses across from the University of Nevada, Reno campus, Reno, Nevada, June 1977",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207433757,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_312b336e10304be2",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 14,
+      "order": 13,
       "content": "One of One Albino River Otter Trapped in Nevada to Become Sustainable Luxury Mittens<br>NEVADA - What wildlife observers believe may have been the Silver State only wild albino North American river otter has been harvested during open furbearer season in Elko County and will soon begin its next chapter as a one of one pair of handcrafted luxury mittens.<br>The exceptionally rare animal was legally trapped along a remote stretch of the Humboldt River drainage in northern Nevada after local anglers spotted the completely white otter near the Ruby Mountains. Biologists noted that river otters are already limited to select northern Nevada waterways under Nevada Department of Wildlife regulations, making a pure white specimen an extraordinary genetic rarity. Fortunately, none of it will go to waste. The pelt has been transferred to an Elko artisan specializing in locally sourced, small batch fur and leather goods.<br>The finished mittens will feature naturally white fur, hand stitched buckskin accents, and what the designer describes as a timeless connection between high desert conservation and wearable Nevada heritage. Because only one animal existed, the mittens will be completely sustainable and impossible to mass produce. The project has already been described as bespoke, locally sourced, river to wrist, and authentically one of one.<br>Designers say preserving the pelt as mittens will allow its unique genetics to be appreciated for generations rather than disappearing in the wild. A small amount of remaining fur may also be used to craft a matching winter cap. Wildlife advocates questioned whether harvesting such a rare Nevada animal was necessary. The designer disagreed, saying you cannot make these out of an otter that is still swimming in it. The mittens are expected to be completed before Christmas, and there will never be another pair.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206964893,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_31e4b8c187b4455b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 11,
+      "order": 10,
       "content": "",
       "imageId": "img_2ffb2f987b8f48e1",
       "imageCaption": "",
@@ -176,14 +176,14 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796206929016,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_32c3b9d1345247a2",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 23,
+      "order": 22,
       "content": "",
       "imageId": "img_f18c3f8783cd4277",
       "imageCaption": "",
@@ -191,14 +191,14 @@
       "imageHeight": 1536,
       "isMarked": false,
       "createdAt": 1796207210058,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_3583ad10b61342ef",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 43,
+      "order": 42,
       "content": "",
       "imageId": "img_89e9d700132c4723",
       "imageCaption": "",
@@ -206,14 +206,14 @@
       "imageHeight": 1536,
       "isMarked": false,
       "createdAt": 1796207712804,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_36d6aa5a36e14bad",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 41,
+      "order": 40,
       "content": "",
       "imageId": "img_b5edd33cf89f414b",
       "imageCaption": "",
@@ -221,14 +221,14 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796207598621,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_42d49ef201ac4974",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 33,
+      "order": 32,
       "content": "",
       "imageId": "img_738375edcdcd46e3",
       "imageCaption": "",
@@ -236,14 +236,14 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207433756,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_57bddf58687c4852",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 25,
+      "order": 24,
       "content": "",
       "imageId": "img_10daf5dc7ddf4209",
       "imageCaption": "",
@@ -251,38 +251,38 @@
       "imageHeight": 1696,
       "isMarked": false,
       "createdAt": 1796207265332,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_64a38caec0e54278",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 8,
+      "order": 7,
       "content": "Much of the old growth forest along Lake Tahoe on the Nevada side was cut down to build the underground tunnels of the Comstock Lode in Virginia City. According to Nevada State Historic Marker 219 at Glenbrook, logging began there in 1861, and before the Carson and Tahoe Lumber and Fluming Company closed in 1898, it harvested 750 million board feet of lumber and 500,000 cords of wood across 80,000 acres of Tahoe Basin timberland.<br>Moving that mountain of Silver State timber up to Virginia City took remarkable frontier engineering. Steam tugs towed log rafts across Lake Tahoe to the sawmills at Glenbrook, where the narrow gauge Lake Tahoe Railroad climbed 910 feet to Spooner Summit. From the top, heavy timbers shot down a 12 mile V flume along Clear Creek into Carson City, where the Virginia and Truckee Railroad hauled the square set framing up the mountain to keep Comstock mines from collapsing.<br>At its peak, Virginia City consumed around 80 million board feet of lumber and 2 million cords of firewood each year. Today, almost every tree around Tahoe is second growth forest, and the original Locomotive No. 1 Glenbrook is preserved at the Nevada State Railroad Museum in Carson City. When you drive US 50 over Spooner Summit or wind down Clear Creek Road, do you ever picture millions of Nevada logs racing down the mountain in that wooden flume?<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206522280,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_66582859715b401c",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 40,
+      "order": 39,
       "content": "For 58 years, the United States would not say out loud that Nevada was hiding Area 51.The government picked the spot in April 1955. A dry salt flat called Groom Lake in remote Lincoln County, tucked beside the Nevada Test Site roughly a hundred miles north of Las Vegas. A Lockheed pilot set a small plane down on the desert playa, the men on board liked what they saw, and the CIA had its Nevada hiding place for the U-2 spy plane.Designer Kelly Johnson gave the desolate valley a joke name to attract workers - Paradise Ranch, soon shortened to the Ranch.The first U-2 flight lifted off the Nevada desert in August 1955.For decades after, officially, there was no base. The Air Force took over the Nellis range site, secret aircraft flew over the Silver State, and anyone asking in nearby Rachel got no real answers.An internal CIA history written in 1992 finally broke the silence. After a 2005 Freedom of Information Act request, the agency released a version on August 15, 2013 with the names Area 51 and Groom Lake left unredacted.The border along Nevada State Route 375 never moved, though. The desert floor is still restricted, the camo dudes still watch from the ridges, and warning signs still guard the dirt roads.Admitting Nevada held the secret turned out to be easy. Letting anybody past the boundary was never on the table.",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207570117,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_689c8e7d5e7543bc",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 9,
+      "order": 8,
       "content": "",
       "imageId": "img_68d517929dbd4c54",
       "imageCaption": "",
@@ -290,26 +290,26 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796206634437,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_6ab26b8cb20b437f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 22,
+      "order": 21,
       "content": "A Nevada twist on the viral Husband Daycare trend could solve one of the biggest headaches facing married couples during the holiday shopping rush.<br>Inspired by real Vegas and Henderson spots like Man Cave Cigar Lounge and luxury ManSpa lounges, the concept lets wives drop off their husbands near major shopping centers like The Summit Reno or the Las Vegas Strip while they browse. Amenities include plush leather recliners, wall-to-wall sports screens, slow-smoked barbecue, premium cigars, and quiet nap zones.<br>The biggest challenge across the Silver State, however, may not be getting husbands to check in, but convincing them to leave when their wives return from the outlets.<br>Weekend reservations for holiday shopping season might need to be booked months in advance.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207062725,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_6b3bec8038c34ee8",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 21,
+      "order": 20,
       "content": "",
       "imageId": "img_2d040c100fb3423e",
       "imageCaption": "",
@@ -317,50 +317,50 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796207062724,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_7b8a1e598d754643",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 26,
+      "order": 25,
       "content": "While California celebrates the opening of the massive Wallis Annenberg Wildlife Crossing, Nevada has quietly become a national leader in wildlife highway crossings across the Silver State.<br>Along Interstate 80 between Wendover and Wells and U.S. Highway 93 north of Wells in Elko County, nine dedicated wildlife overpasses and underpasses built by the Nevada Department of Transportation and the Nevada Department of Wildlife safely guide tens of thousands of migrating mule deer over busy traffic each year, protecting both Nevada drivers and native wildlife across 1.5 million acres of high desert habitat.",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207265333,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_7c242a9a765b4759",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 30,
+      "order": 29,
       "content": "MOVING IN NEVADA? Rental rates in North Las Vegas plunged 23.1% year over year in October, according to a new report, marking the steepest drop in the Las Vegas Valley.<br>Rents also declined in Henderson and the city of Las Vegas as more available apartments and single family homes push Southern Nevada landlords to compete for tenants across Clark County.<br>Whether you are relocating within the Silver State or hunting for a better lease deal near Summerlin, Downtown Las Vegas, or Henderson, Nevada renters finally have more room to negotiate.<br>Are you planning a move in Nevada anytime soon?<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207362091,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_81733b86ace14ba0",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 36,
-      "content": "In 1925, on the desert waters of Pyramid Lake, Nevada, Paiute angler Johnny Skimmerhorn landed the largest Lahontan cutthroat trout ever recorded.The fish became legendary for its size.Records confirm it weighed 41 pounds, a giant even among Lahontan cutthroat trout, Nevada's official state fish and the top predator of ancient Lake Lahontan.When mounted on display, its scale became almost unreal.Standing beside it, an angler looked small.Behind the shocking photo is a deeper story about the Great Basin itself.Lahontan cutthroat trout are built for a world of alkaline water, heat, and survival. Their enormous bodies were shaped by the need to hunt smaller fish, endure drought, and survive in one of the harshest desert basins on Earth.This fish was not a monster from myth.It was a product of Nevada at its most extreme.Its size made it famous, but also turned it into a symbol of something more fragile - a desert lake where life depends on Truckee River snowmelt and fragile balance.Decades later, the mounted trout still feels overwhelming.A giant from the desert.A world record that still stands.And a reminder that Nevada once produced wildlife almost impossible to imagine.",
+      "order": 35,
+      "content": "In 1925, on the desert waters of Pyramid Lake, Nevada, <b>Paiute angler</b> Johnny Skimmerhorn landed the largest Lahontan cutthroat trout ever recorded.The fish became legendary for its size.Records confirm it weighed 41 pounds, a giant even among Lahontan cutthroat trout, Nevada's official state fish and the top predator of ancient Lake Lahontan.When mounted on display, its scale became almost unreal.Standing beside it, an angler looked small.Behind the shocking photo is a deeper story about the Great Basin itself.Lahontan cutthroat trout are built for a world of alkaline water, heat, and survival. Their enormous bodies were shaped by the need to hunt smaller fish, endure drought, and survive in one of the harshest desert basins on Earth.This fish was not a monster from myth.It was a product of Nevada at its most extreme.Its size made it famous, but also turned it into a symbol of something more fragile - a desert lake where life depends on Truckee River snowmelt and fragile balance.Decades later, the mounted trout still feels overwhelming.A giant from the desert.A world record that still stands.And a reminder that Nevada once produced wildlife almost impossible to imagine.",
       "align": "left",
-      "isMarked": false,
+      "isMarked": true,
       "createdAt": 1796207503130,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_854e32a356e54e2a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 7,
+      "order": 6,
       "content": "",
       "imageId": "img_4fef8ff823ba44a5",
       "imageCaption": "",
@@ -368,14 +368,14 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796206522279,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_8f37130a304d4216",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 19,
+      "order": 18,
       "content": "",
       "imageId": "img_24c5c5e04c244ded",
       "imageCaption": "",
@@ -383,14 +383,14 @@
       "imageHeight": 2048,
       "isMarked": false,
       "createdAt": 1796207050070,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_93242ee26f3c4a05",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 27,
+      "order": 26,
       "content": "",
       "imageId": "img_5c640bd9887d467e",
       "imageCaption": "",
@@ -398,38 +398,38 @@
       "imageHeight": 1696,
       "isMarked": false,
       "createdAt": 1796207285103,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_948b960830634331",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 44,
+      "order": 43,
       "content": "A Summerlin backyard in Nevada could accommodate considerably more than the traditional desert movie night.\n\nA large outdoor movie screen overlooks six marked golf cart parking spaces built for local cart-path commuters, with a small concession stand positioned beside the gate.\n\nThe setup raises a real Nevada neighborhood question - does a backyard screening become a commercial theater requiring a state business license and Southern Nevada Health District approval once the homeowner starts charging for popcorn?\n",
       "align": "left",
-      "isMarked": false,
+      "isMarked": true,
       "createdAt": 1796207712805,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_9ba721896a2b456b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 4,
+      "order": 3,
       "content": "A fence dispute in a Henderson neighborhood has apparently reached new heights. Literally.<br>Residents near Horizon Ridge and Stephanie say a homeowner has started constructing what appears to be a 22-foot-tall wooden privacy wall along his backyard property line, towering well above standard Southern Nevada cinderblock walls and neighboring roofs.<br>According to neighbors, the whole thing started over complaints about backyard pool noise, outdoor security cameras, and people allegedly peeking over the original six-foot barrier.<br>Instead of arguing with the HOA or city code enforcement anymore, the homeowner reportedly decided nobody in the Las Vegas Valley was going to see ANYTHING happening in his backyard ever again.<br>Construction is still underway, and several neighbors are already questioning whether a 22-foot wooden wall built far past Henderson residential height limits could survive a Mojave desert windstorm without licensed Nevada engineering.<br>One neighbor reportedly described it as the Great Wall of Henderson.<br>Here is where things get interesting. If it is entirely on his Nevada property and he is paying for it, should he be allowed to build it, or do neighbors and city code officers have every reason to step in?<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206466787,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_9d0c1b4c10ba434b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 29,
+      "order": 28,
       "content": "",
       "imageId": "img_7eb7acd4a6e341c7",
       "imageCaption": "",
@@ -437,14 +437,14 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207362090,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_a17404ff0a8f44ec",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 35,
+      "order": 34,
       "content": "",
       "imageId": "img_494e40e2f15247ac",
       "imageCaption": "",
@@ -452,50 +452,50 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207503129,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_a583890bf86f468a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 2,
+      "order": 1,
       "content": "Thirty nine of them on one map, and that is nowhere close to all of them.&nbsp;<br>Nevada has more abandoned towns than living ones. People repeat that line across the Silver State and rarely put it on paper, so here are thirty nine plotted right where they sit, from Jarbidge near the Idaho line down to Nelson in Eldorado Canyon.<br>What a map reveals that a list never does is the pattern. Nevada ghost towns are not scattered at random. They follow the mountain ranges where silver and gold veins ran, and they cluster where short line railroads once reached. Hamilton in White Pine County held around twelve thousand people in 1869 and is stone foundations now. Aurora in Mineral County topped ten thousand in 1863. Rawhide hit seven thousand in 1908 before an open pit mine swallowed the townsite.<br>The gold dots mark places where structures still stand or locals still call home. Berlin is preserved as a Nevada state park with ichthyosaur fossils on display. Rhyolite near Beatty still holds its iconic Bottle House and concrete bank walls. Goldfield, Belmont, Manhattan, Unionville, Tuscarora, Midas, Jarbidge, and Nelson all still have full time residents, which is why calling them ghost towns annoys the people who live there.<br>The open circles are the true high desert ruins. Metropolis in Elko County still shows the stone arch of its old schoolhouse. Candelaria, Wonder, Fairview, Ward, Osceola, and Delamar leave behind scattered foundations, brick chimneys, and silent hillside cemeteries.<br>Some can be reached in a sedan off US 50 or US 95. Others demand high clearance, a full tank, and someone back home who knows your route.<br>Find yours.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206438477,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_a65c127e25f04c1b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 6,
+      "order": 5,
       "content": "June 17th, 2020, 11.22 AM on the Las Vegas Strip in Nevada. No photoshop or retouching done. I was flown into McCarran International Airport for a work trip just two weeks after Nevada casinos reopened following the historic 78 day shutdown. We had barely landed in Clark County when someone tested positive and the entire job was cancelled. I snapped this surreal view of an eerily quiet Las Vegas Boulevard from the pedestrian bridge near The Venetian.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206486462,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_b85c907775f3449f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 42,
+      "order": 41,
       "content": "A Pahrump couple going through a Nevada community property divorce agreed to split their double-wide right down the marriage line. Sunday night, two wide-load trucks pulled out of the same desert lot and turned in opposite directions toward Highway 160. Hers carried the kitchen and living room. His carried the bedrooms, both bathrooms and the air conditioning thermostat.\n\nHe says he agreed to let her have the kitchen because he thought she meant the appliances. She says he had the full six-week Nevada residency period to ask what the kitchen meant. His lunch for Monday was still in the fridge when her truck rolled toward Vegas.\n",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207598622,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_bc05b0c1a6794799",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 1,
+      "order": 0,
       "content": "",
       "imageId": "img_fa9872fc48dc4645",
       "imageCaption": "",
@@ -503,14 +503,14 @@
       "imageHeight": 2048,
       "isMarked": false,
       "createdAt": 1796206438476,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_bc27fa4e08c043aa",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 5,
+      "order": 4,
       "content": "",
       "imageId": "img_a61f33a578b845d5",
       "imageCaption": "",
@@ -518,26 +518,26 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796206486461,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_bc7886e1cefe417f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 38,
+      "order": 37,
       "content": "Nevada is one of the few US states that has elected someone who was already dead<br>In November 2018, rural voters in Nye County and Assembly District 36 elected Dennis Hof to the Nevada Legislature nearly three weeks after he passed away in Crystal, Nevada.",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207539068,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_bdf8973301564cea",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 15,
+      "order": 14,
       "content": "",
       "imageId": "img_223977ee1a8148ce",
       "imageCaption": "",
@@ -545,14 +545,14 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796206980461,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_cb1feb2d40664dd3",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 17,
+      "order": 16,
       "content": "",
       "imageId": "img_da8fa4a60f7e40e6",
       "imageCaption": "",
@@ -560,62 +560,62 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207005370,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_d68f2efe3a0b4a72",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 10,
+      "order": 9,
       "content": "Wednesday we have lower chances of rain across the Las Vegas Valley with a high near 58 degrees and 49 overnight. Here is a great shot of rain soaked Red Rock Canyon in the Spring Mountains of Nevada after the desert storm. Have a great hump day<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206634438,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_d9161aa6418a421e",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 24,
+      "order": 23,
       "content": "BREAKING Magnitude 4.4 Earthquake Shakes Northern Nevada<br>A magnitude 4.4 earthquake struck just after 10 AM PST, about 12 miles southeast of Silver Springs and roughly 17 miles east-southeast of Stagecoach in Lyon County.<br>The quake was about 4 miles deep and was felt across Northern Nevada, including Fallon and near Lake Tahoe. Residents across the Silver State reported the shaking to the USGS and the Nevada Seismological Laboratory.<br>Lyon County emergency officials and the USGS report no significant damage from this earthquake.<br>Did you feel it?Let us know down below<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207210059,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_def35e8a1c834b18",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 12,
+      "order": 11,
       "content": "While neighboring Utah became the first U.S. state to ban Pride flags on government buildings and public school property, Nevada has no statewide prohibition, leaving display decisions to local school boards and municipalities across the Silver State. From classroom flag disputes in the Clark County School District and Washoe County schools to official Pride flag raisings at Reno City Hall and Las Vegas civic plazas, the issue continues to draw strong attention from Nevada educators, parents, and LGBTQ advocates. Supporters argue that Pride flags promote visibility, equality, and belonging for students and residents, while critics contend that public classrooms and government buildings should remain neutral spaces. The debate reflects a broader conversation across Nevada over how public institutions should balance community representation with neutrality.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206929017,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_e3ed8d2dc23b4523",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 16,
+      "order": 15,
       "content": "Churchill County, Nevada, grows some of the most famous melons in the American West. Around Fallon in the Lahontan Valley, local farmers produce the legendary Hearts of Gold cantaloupe, a sweet desert crop that has put this high-desert community on the agricultural map for more than a century.<br>Fallon sits in one of the driest regions in the country, yet snowpack water from the Newlands Reclamation Project turned the valley into an oasis. In 1911, local farmer O.J. Vannoy crossbred melon seeds from Michigan and developed a cantaloupe with a thick, hardy rind. By the 1920s, trainloads of Fallon melons were shipping across the nation.<br>Cantaloupes are a tough crop to grow in northern Nevada. Farmers rely on carefully timed canal irrigation while battling desert heat, unpredictable winds, and summer pests. Drivers passing through Fallon each summer can spot the green vines stretching across irrigated fields.<br>The industry has been through some hard times. Shifting markets, recurring drought, and tight water supplies pushed many growers out of commercial melon production, leaving far fewer farms than during the boom years.<br>Even so, dedicated Fallon families kept the heirloom seeds alive and launched the Fallon Cantaloupe Festival in 1985 to celebrate the harvest. The next time someone slices into a sweet Nevada cantaloupe in late summer, there is a good chance it grew in a sunlit field near Fallon.<br>",
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206980462,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_eb8bb0b2beb24cc1",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "image",
-      "order": 39,
+      "order": 38,
       "content": "",
       "imageId": "img_6a9ebeb97ff34a5a",
       "imageCaption": "",
@@ -623,31 +623,19 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207570116,
-      "updatedAt": 1796212399071
-    },
-    {
-      "id": "blk_f87fc3bddb6343ad",
-      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
-      "noteId": "note_30c145f2b8f04b82",
-      "type": "text",
-      "order": 0,
-      "content": "",
-      "align": "left",
-      "isMarked": false,
-      "createdAt": 1796206384280,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     },
     {
       "id": "blk_faa4b92779c446f8",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
       "type": "text",
-      "order": 28,
+      "order": 27,
       "content": "I do not recall being this heavy yesterday. Black bear spotted in Incline Village, Nevada during late autumn hyperphagia before winter denning in the Carson Range.<br>Every fall across Northern Nevada, from Lake Tahoe to the foothills of Reno, black bears enter a massive feeding frenzy and pack on extra weight to survive the Sierra snow. According to the Nevada Department of Wildlife, bears can consume up to 20,000 calories a day in November before curling up in their dens.<br>",
       "align": "left",
-      "isMarked": false,
+      "isMarked": true,
       "createdAt": 1796207285104,
-      "updatedAt": 1796212399071
+      "updatedAt": 1796293035760
     }
   ],
   "folders": [
@@ -1344,7 +1332,7 @@
       "height": 1414,
       "sizeBytes": 219119,
       "storagePath": "github:media/img_ef710b1b6e08475b.jpg",
-      "uploadStatus": "local-only",
+      "uploadStatus": "uploaded",
       "createdAt": 1796198569175,
       "updatedAt": 1796198569175,
       "deletedAt": null
@@ -1363,7 +1351,7 @@
       "height": 1536,
       "sizeBytes": 757993,
       "storagePath": "github:media/img_f18c3f8783cd4277.jpg",
-      "uploadStatus": "local-only",
+      "uploadStatus": "uploaded",
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207210029,
       "updatedAt": 1796207210029,
@@ -1384,7 +1372,7 @@
       "sizeBytes": 62720,
       "storagePath": "github:media/img_fa9872fc48dc4645.webp",
       "originalImageId": "img_0ff4cc1eefc24c2a",
-      "uploadStatus": "local-only",
+      "uploadStatus": "uploaded",
       "exifSummary": "Software: Picasa",
       "createdAt": 1796210929284,
       "updatedAt": 1796210929284,
@@ -1416,7 +1404,7 @@
     "githubBackupDisconnected": false,
     "language": "en",
     "createdAt": 1796127069988,
-    "updatedAt": 1796210724284
+    "updatedAt": 1796292958060
   },
   "mediaIndex": {
     "img_009e72da72af4c46": {
