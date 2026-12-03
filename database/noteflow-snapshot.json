@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-03T13:41:08.107Z",
+  "exportedAt": "2026-12-03T16:49:13.229Z",
   "notes": [
     {
       "id": "note_30c145f2b8f04b82",
@@ -40,9 +40,205 @@
         }
       },
       "coverImageId": "img_fa9872fc48dc4645"
+    },
+    {
+      "id": "note_6f2e294691684385",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "title": "Nevada 26/11/26",
+      "description": "Only in Nevada do we instinctively hold our breath driving through Cave Rock at Lake Tahoe like there is an Olympic gold medal waiting on the other side. It does not matter if you are 8 or 80. You see that giant volcanic",
+      "tags": [],
+      "isFavorite": false,
+      "isArchived": false,
+      "coverImageId": "img_755d71cbdccf40f7",
+      "imageCount": 21,
+      "textCount": 107,
+      "syncStatus": "synced",
+      "noteDate": "2026-11-26",
+      "isDraft": false,
+      "importSourceHash": "hrn_1t1p46",
+      "createdAt": 1795691664734,
+      "updatedAt": 1795694676997,
+      "deletedAt": null
     }
   ],
   "contentBlocks": [
+    {
+      "id": "blk_0086ad30f90f4f0a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 47,
+      "content": "",
+      "imageId": "img_229ce1f6e1fa4eb2",
+      "imageCaption": "",
+      "imageWidth": 1846,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1795691664781,
+      "updatedAt": 1795691664781
+    },
+    {
+      "id": "blk_010ff925d2344cde",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 18,
+      "content": "The family eventually moved south to Henderson, where Luna enjoyed soaking up the warm Nevada desert sunshine and welcomed another cat sibling.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664752,
+      "updatedAt": 1795691664752
+    },
+    {
+      "id": "blk_022940dcb3624a20",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 48,
+      "content": "A REMARKABLE NIGHT IN NEVADA&#39;S NOVEMBER SKY!",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664782,
+      "updatedAt": 1795691664782
+    },
+    {
+      "id": "blk_02b5672ac0e84f37",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 80,
+      "content": "#nevada #lasvegas #laketahoe",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664814,
+      "updatedAt": 1795691664814
+    },
+    {
+      "id": "blk_02e6f2a70e254b69",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 77,
+      "content": "Camera - Orbital spacecraft photography",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664811,
+      "updatedAt": 1795691664811
+    },
+    {
+      "id": "blk_036a8904f9634df2",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 111,
+      "content": "Name - Taylor Marr",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664845,
+      "updatedAt": 1795691664845
+    },
+    {
+      "id": "blk_0392f7ac8f3c42a3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 91,
+      "content": "Which part of Nevada has your heart, and which town will always feel like home?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664825,
+      "updatedAt": 1795691664825
+    },
+    {
+      "id": "blk_05a96edae8eb4a99",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 56,
+      "content": "Picon Punch is the one Nevada drink that nobody can easily explain, yet everybody orders it. It is deep amber. It is bitter and sweet. It tastes like the high desert. Ask ten people at a northern Nevada bar what is in it, and you will get ten different answers.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664790,
+      "updatedAt": 1795691664790
+    },
+    {
+      "id": "blk_0607fb1e432543f8",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 125,
+      "content": "#MrMBB333 #Nevada #BreakingNews",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664859,
+      "updatedAt": 1795691664859
+    },
+    {
+      "id": "blk_06187cf12b3d4180",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 53,
+      "content": "A clear reminder that Nevada&#39;s unpolluted desert skies offer front-row seats to extraordinary astronomical events.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664787,
+      "updatedAt": 1795691664787
+    },
+    {
+      "id": "blk_061d7896779e4e5b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 28,
+      "content": "",
+      "imageId": "img_f3e82610a0fd4249",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664762,
+      "updatedAt": 1795691664762
+    },
+    {
+      "id": "blk_0a68202bcaf94ab7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 39,
+      "content": "",
+      "imageId": "img_18ec70d40aad4549",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1795691664773,
+      "updatedAt": 1795691664773
+    },
+    {
+      "id": "blk_0b9acb4018284ecc",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 64,
+      "content": "Summer is when this Nevada engineering truly shines. When outdoor temperatures soar past 110 degrees, thousands of visitors wander through cool, shaded corridors in shorts and t-shirts. Because each resort themes its own stretch, the scenery shifts from Venetian canals and Egyptian temples to sleek modern glass as you go. Getting a little lost is half the fun.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664798,
+      "updatedAt": 1795691664798
+    },
+    {
+      "id": "blk_0df3b069e6c541c3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 74,
+      "content": "Major Cities - Las Vegas, Henderson, Reno, North Las Vegas, Sparks, Carson City, Elko",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664808,
+      "updatedAt": 1795691664808
+    },
     {
       "id": "blk_0fdb4d44bd6848f6",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -54,6 +250,18 @@
       "isMarked": false,
       "createdAt": 1796207394196,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_107a3e95999c4f65",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 20,
+      "content": "The little cat who kept returning to her old home ended up finding a whole new family waiting inside.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664754,
+      "updatedAt": 1795691664754
     },
     {
       "id": "blk_12387a57c08b4e35",
@@ -113,6 +321,57 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_1598bab142b040bf",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 119,
+      "content": "While communities across Northern Nevada brace for shifting desert winds, thousands of families are being forced to leave their homes.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664853,
+      "updatedAt": 1795691664853
+    },
+    {
+      "id": "blk_19d9b30296f84d55",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 43,
+      "content": "Tribal communities have led these recovery efforts for decades, reviving desert lake and river ecosystems while preserving deep cultural ties to native fish species.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664777,
+      "updatedAt": 1795691664777
+    },
+    {
+      "id": "blk_1a5198c730554507",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 98,
+      "content": "",
+      "imageId": "img_e1d8286f57124731",
+      "imageCaption": "",
+      "imageWidth": 1536,
+      "imageHeight": 2728,
+      "isMarked": false,
+      "createdAt": 1795691664832,
+      "updatedAt": 1795691664832
+    },
+    {
+      "id": "blk_1b3e31d426044867",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 11,
+      "content": "Do you still go out in Nevada on Thanksgiving Eve? Do you think the tradition is slowly fading away?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664745,
+      "updatedAt": 1795691664745
+    },
+    {
       "id": "blk_1bd9b163555d42fb",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -123,6 +382,36 @@
       "isMarked": false,
       "createdAt": 1796207050071,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_1c693588956b4f09",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 117,
+      "content": "",
+      "imageId": "img_147cf051b75c4419",
+      "imageCaption": "",
+      "imageWidth": 1568,
+      "imageHeight": 2666,
+      "isMarked": false,
+      "createdAt": 1795691664851,
+      "updatedAt": 1795691664851
+    },
+    {
+      "id": "blk_1cdf55a617ac49f6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 126,
+      "content": "",
+      "imageId": "img_d75cbd235347465e",
+      "imageCaption": "",
+      "imageWidth": 2400,
+      "imageHeight": 1788,
+      "isMarked": false,
+      "createdAt": 1795691664860,
+      "updatedAt": 1795691664860
     },
     {
       "id": "blk_21a7759c392f4e0a",
@@ -152,6 +441,120 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_281b3f656e7045f7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 72,
+      "content": "Nature stands out just as much, with Lake Tahoe, Lake Mead, Pyramid Lake, the Ruby Mountains, and Red Rock Canyon adding to Nevada&#39;s remarkable landscape.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664806,
+      "updatedAt": 1795691664806
+    },
+    {
+      "id": "blk_28cc1940560a4b30",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 17,
+      "content": "She fit right in with Jasper and Sugar, and when both senior pets sadly passed away, Luna helped Lori through the heartbreak.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664751,
+      "updatedAt": 1795691664751
+    },
+    {
+      "id": "blk_290e18e4394d42dc",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 115,
+      "content": "Anyone with information is urged to contact the Lyon County Sheriff&#39;s Office at 775-463-6620 or dial 911 immediately.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664849,
+      "updatedAt": 1795691664849
+    },
+    {
+      "id": "blk_2977fba3306743d3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 99,
+      "content": "If you are in Las Vegas, across Clark County, or anywhere in Nevada, please keep your eyes open and help share this alert. Every share across the Silver State helps bring missing children home safely to their families. Summer, if you see this, please reach out and contact someone right away. Anyone in the Las Vegas Valley or Southern Nevada with information is urged to contact the Las Vegas Metropolitan Police Department at 702-828-3111 or call 911 immediately. #Nevada #LasVegas #Vegas #SilverState #MissingKids",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664833,
+      "updatedAt": 1795691664833
+    },
+    {
+      "id": "blk_2a86476eaa234a01",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 93,
+      "content": "",
+      "imageId": "img_aee002131f63475e",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2374,
+      "isMarked": false,
+      "createdAt": 1795691664827,
+      "updatedAt": 1795691664827
+    },
+    {
+      "id": "blk_2ac6ede571604d76",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 27,
+      "content": "In the end, Nevadans take it in stride. They pack extra water, wave at the NDOT crew, and say Well, they have to widen it sometime. Then they ask when it will be done. The answer is always next spring. Keep a full tank and a good playlist ready. The orange barrels are not going anywhere.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664761,
+      "updatedAt": 1795691664761
+    },
+    {
+      "id": "blk_2d9b1866fecd4da4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 127,
+      "content": "Nevada is taking action to protect Indigenous communities across the Silver State. On Indigenous Peoples Day in Las Vegas, Assemblymember Shea Backus and the Native Voters Alliance Nevada unveiled plans for legislation to create a statewide Missing and Murdered Indigenous Peoples alert system. If passed, Nevada will become the seventh state in the United States to launch an MMIP alert, rapidly connecting Tribal Nations, law enforcement, media, and the public when an Indigenous person goes missing. With Native people facing murder rates ten times the national average, this Nevada initiative bridges critical jurisdictional gaps to ensure urgent action when every minute counts.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664861,
+      "updatedAt": 1795691664861
+    },
+    {
+      "id": "blk_2db2c5b0c90a4595",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 100,
+      "content": "",
+      "imageId": "img_82a384a05364437c",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664834,
+      "updatedAt": 1795691664834
+    },
+    {
+      "id": "blk_2ed04f7168194050",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 106,
+      "content": "A 15-year-old child is missing in Northern Nevada, and every share across the Silver State could help bring Taylor Marr home safely.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664840,
+      "updatedAt": 1795691664840
+    },
+    {
       "id": "blk_312b336e10304be2",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -162,6 +565,18 @@
       "isMarked": false,
       "createdAt": 1796206964893,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_3152d9edcdc74617",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 122,
+      "content": "The crisis is stretching across regional borders. The Nevada State Emergency Operations Center has activated to coordinate rescue efforts, neighboring California communities are monitoring drifting smoke plumes, and dozens of homes and local ecosystems have been impacted.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664856,
+      "updatedAt": 1795691664856
     },
     {
       "id": "blk_31e4b8c187b4455b",
@@ -194,6 +609,30 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_34a2385aa50341c1",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 41,
+      "content": "After nearly disappearing from northern Nevada in the twentieth century, the state fish has made a remarkable comeback. Still, wild self-sustaining populations occupy only a small fraction of their historic range across the Great Basin.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664775,
+      "updatedAt": 1795691664775
+    },
+    {
+      "id": "blk_34c65e72f76946dd",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 54,
+      "content": "Did you catch the supermoon shining over Nevada this week?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664788,
+      "updatedAt": 1795691664788
+    },
+    {
       "id": "blk_3583ad10b61342ef",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -207,6 +646,18 @@
       "isMarked": false,
       "createdAt": 1796207712804,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_36c7833c27ac40fa",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 95,
+      "content": "AAA estimated more than 817,000 Nevadans would hit the road for Thanksgiving travel, joining hundreds of thousands of drivers heading toward Las Vegas and across the Silver State. This classic holiday rush along Interstate 15 near the Nevada-California state line and through the Resort Corridor shows what peak travel looks like in Nevada, a glowing river of red brake lights stretching across the Mojave Desert in both directions.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664829,
+      "updatedAt": 1795691664829
     },
     {
       "id": "blk_36d6aa5a36e14bad",
@@ -224,6 +675,69 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_3b43cb9621cb47de",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 46,
+      "content": "For decades, Nevada highways have relied almost entirely on gasoline to cross hundreds of miles of open desert. Electric vehicles are now cutting into that fuel demand every single day, powered by the Silver State&#39;s own lithium mines and battery factories from Silver Peak to Reno. The shift taking shape along Interstate 15 and Interstate 80 is no longer too small to ignore. It is the kind of change that is reshaping how Nevada plans its power grids, mining economy, and energy security.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664780,
+      "updatedAt": 1795691664780
+    },
+    {
+      "id": "blk_3c85b5834d5448c3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 108,
+      "content": "At just 15 years old, Taylor deserves a future filled with hope and opportunity. Someone traveling along Interstate 80 or around the Fernley community may have noticed a detail that could help local investigators. Even the smallest tip can make a critical difference.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664842,
+      "updatedAt": 1795691664842
+    },
+    {
+      "id": "blk_3d7f3f9cd966478f",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 121,
+      "content": "More than 6,000 residents have already evacuated, and officials warn that toxic ash and disturbed hazardous materials pose serious immediate health risks.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664855,
+      "updatedAt": 1795691664855
+    },
+    {
+      "id": "blk_3fce0d5094604073",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 45,
+      "content": "",
+      "imageId": "img_84416d0a080e4b89",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664779,
+      "updatedAt": 1795691664779
+    },
+    {
+      "id": "blk_40564470f6524327",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 118,
+      "content": "NEVADA DECLARES DISASTER EMERGENCY AS TOXIC ASH AND FIRES FORCE THOUSANDS TO EVACUATE",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664852,
+      "updatedAt": 1795691664852
+    },
+    {
       "id": "blk_42d49ef201ac4974",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -239,6 +753,162 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_43a87023674740ce",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 76,
+      "content": "Altitude - Approximately 400 km above Earth",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664810,
+      "updatedAt": 1795691664810
+    },
+    {
+      "id": "blk_463caf8d32164b16",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 84,
+      "content": "Southern Nevada brings Mojave Desert landscapes, Red Rock Canyon sunsets, Hoover Dam, and endless sunshine.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664818,
+      "updatedAt": 1795691664818
+    },
+    {
+      "id": "blk_468910a1eba14bbe",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 35,
+      "content": "What would you do if a herd of wild bighorn sheep crashed your afternoon picnic?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664769,
+      "updatedAt": 1795691664769
+    },
+    {
+      "id": "blk_46dc23728b5a4d9f",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 2,
+      "content": "Halfway through, your vision starts fading, your ancestors are appearing, and a tourist in front of you decides to hit their brakes to look at the water. You are seeing stars, your lungs are filing a formal complaint, but quitting is not an option.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664736,
+      "updatedAt": 1795691664736
+    },
+    {
+      "id": "blk_48450097df934858",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 66,
+      "content": "",
+      "imageId": "img_d88a54d020bf4635",
+      "imageCaption": "",
+      "imageWidth": 1984,
+      "imageHeight": 2150,
+      "isMarked": false,
+      "createdAt": 1795691664800,
+      "updatedAt": 1795691664800
+    },
+    {
+      "id": "blk_4943a201626e4176",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 78,
+      "content": "Time - 7 00 AM PST - November 24, 2026",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664812,
+      "updatedAt": 1795691664812
+    },
+    {
+      "id": "blk_4cbac6b878744d03",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 5,
+      "content": "",
+      "imageId": "img_76623c6e521f4122",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664739,
+      "updatedAt": 1795691664739
+    },
+    {
+      "id": "blk_4cd83a80064949e6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 9,
+      "content": "",
+      "imageId": "img_03e3600c430b4392",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664743,
+      "updatedAt": 1795691664743
+    },
+    {
+      "id": "blk_4cfe9abde7c1427e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 96,
+      "content": "Thanksgiving dinner is at 6. What time are you leaving?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664830,
+      "updatedAt": 1795691664830
+    },
+    {
+      "id": "blk_56bd63052d544e79",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 105,
+      "content": "",
+      "imageId": "img_3eafc69fb7d44179",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1795691664839,
+      "updatedAt": 1795691664839
+    },
+    {
+      "id": "blk_575e0651e8cd4a5a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 120,
+      "content": "Governor Joe Lombardo has declared a state of emergency across Washoe County and the Reno-Sparks Indian Colony as destructive fires threaten critical infrastructure and residential neighborhoods.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664854,
+      "updatedAt": 1795691664854
+    },
+    {
+      "id": "blk_57684a52bf3a44c9",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 32,
+      "content": "In case you have not heard, there are high wind warnings for Tahoe and wind advisories for most of western Nevada. I will have links for those in the comments.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664766,
+      "updatedAt": 1795691664766
+    },
+    {
       "id": "blk_57bddf58687c4852",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -252,6 +922,69 @@
       "isMarked": false,
       "createdAt": 1796207265332,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_59ebc9e7ad1a44e5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 65,
+      "content": "Nevada took an extreme desert climate and built a walkable oasis. Next time the Mojave heat peaks, grab a cold drink and take the indoor route. Your sneakers can enjoy a break from the scorching sidewalk.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664799,
+      "updatedAt": 1795691664799
+    },
+    {
+      "id": "blk_5db39529b40b455d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 81,
+      "content": "",
+      "imageId": "img_0a247edbe4ac4145",
+      "imageCaption": "",
+      "imageWidth": 1984,
+      "imageHeight": 2170,
+      "isMarked": false,
+      "createdAt": 1795691664815,
+      "updatedAt": 1795691664815
+    },
+    {
+      "id": "blk_5e3ec94f1445481a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 112,
+      "content": "Missing Since - November 3, 2026",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664846,
+      "updatedAt": 1795691664846
+    },
+    {
+      "id": "blk_608c0bfc085c4abb",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 58,
+      "content": "Every northern Nevadan grew up seeing it on the table anyway. It was the glass clinking at family-style Basque dinners in Elko, Winnemucca, and Reno. It was the unofficial state drink that started with Basque sheepherders in the 1900s and never left. Out-of-state friends will squint at the glass and ask what is inside. A Nevadan will pause, smile, and say, It is a Picon Punch. That is the whole answer. It is also the only answer.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664792,
+      "updatedAt": 1795691664792
+    },
+    {
+      "id": "blk_625be6c3f582447d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 89,
+      "content": "And that is the beauty of the Silver State. One state, yet so many distinct landscapes, lifestyles, and personalities.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664823,
+      "updatedAt": 1795691664823
     },
     {
       "id": "blk_64a38caec0e54278",
@@ -278,6 +1011,30 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_6775891c7a5c4392",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 67,
+      "content": "#BREAKING - The Great Reno Balloon Race in Reno, Nevada will be pushed back to Saturday due to strong Washoe Zephyr winds.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664801,
+      "updatedAt": 1795691664801
+    },
+    {
+      "id": "blk_6832a0db2e6b4a0d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 13,
+      "content": "When Lori moved into her new home in Reno, Nevada, a little cat kept showing up at her front porch every single day.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664747,
+      "updatedAt": 1795691664747
+    },
+    {
       "id": "blk_689c8e7d5e7543bc",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -291,6 +1048,18 @@
       "isMarked": false,
       "createdAt": 1796206634437,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_6970ea31349c4e4c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 50,
+      "content": "NASA includes this November Full Moon in its 2026 supermoon calendar, as it occurred close to the Moon&#39;s nearest orbital approach to Earth, lighting up wide desert landscapes from Tonopah to Great Basin National Park.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664784,
+      "updatedAt": 1795691664784
     },
     {
       "id": "blk_6ab26b8cb20b437f",
@@ -320,6 +1089,90 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_6ce8b2bae0b64553",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 57,
+      "content": "Some say it is mostly orange bitters. Others swear it is brandy with a secret herbal liqueur. A few will tell you it is just grenadine and soda water with a kick. Someone&#39;s uncle insists it tastes like spiced cherry root beer. Nobody is fully wrong, and nobody is fully right. That is part of the magic.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664791,
+      "updatedAt": 1795691664791
+    },
+    {
+      "id": "blk_6e13dbf50fdc436c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 26,
+      "content": "The strangest part is the empty work zone. Barrels line the asphalt for twelve miles. The speed limit drops to 45. Not a single worker is in sight. A lone excavator sits in the dirt like a sleeping dinosaur. People slow down anyway, out of respect for the Nevada Highway Patrol waiting behind a billboard.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664760,
+      "updatedAt": 1795691664760
+    },
+    {
+      "id": "blk_6fd3e1bdeb734795",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 7,
+      "content": "Expect statewide DUI blitz patrols, unmarked vehicles and troopers possessing the ability to become completely invisible until your Nevada DMV registration tag expires.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664741,
+      "updatedAt": 1795691664741
+    },
+    {
+      "id": "blk_72250c13fa4d49bb",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 14,
+      "content": "After asking a neighbor down the street, she learned that Luna had lived in that very house before her previous family moved away and left her behind.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664748,
+      "updatedAt": 1795691664748
+    },
+    {
+      "id": "blk_75a5ef5bbf1c4a4c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 90,
+      "content": "Nevada does not need five different state names. It already has five completely different worlds.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664824,
+      "updatedAt": 1795691664824
+    },
+    {
+      "id": "blk_75af346abf9d4e0a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 101,
+      "content": "A 16-year-old teen is missing in Southern Nevada, and the Las Vegas community is asked to help bring Maleaha Cepeda home safely.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664835,
+      "updatedAt": 1795691664835
+    },
+    {
+      "id": "blk_7acfd44cb5554ca5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 114,
+      "content": "Age - 15",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664848,
+      "updatedAt": 1795691664848
+    },
+    {
       "id": "blk_7b8a1e598d754643",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -344,6 +1197,42 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_7c46327586bb4847",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 24,
+      "content": "The detours are works of art. One arrow sends you left. The next sends you right. By the third turn, you are on a dusty gravel road next to a wild burro. The burro looks as confused as you do. A rancher waves from a pickup truck and keeps going. Somehow, you end up right back where you started. The GPS says Recalculating in a very tired voice.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664758,
+      "updatedAt": 1795691664758
+    },
+    {
+      "id": "blk_7f33a9391d8744f3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 107,
+      "content": "Taylor Marr was last seen on November 3, 2026, in Fernley, Nevada. Since that day, families and neighbors throughout Lyon County and the Reno-Sparks corridor have been searching for answers to help bring this young Nevadan home.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664841,
+      "updatedAt": 1795691664841
+    },
+    {
+      "id": "blk_7fe0c28c9d0944cb",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 69,
+      "content": "Nevada from Space",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664803,
+      "updatedAt": 1795691664803
+    },
+    {
       "id": "blk_81733b86ace14ba0",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -354,6 +1243,42 @@
       "isMarked": true,
       "createdAt": 1796207503130,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_82a1ca689c314f46",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 88,
+      "content": "Northeastern Nevada brings the rugged Ruby Mountains, Lamoille Canyon, ranching heritage, and a slower pace of life in Elko.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664822,
+      "updatedAt": 1795691664822
+    },
+    {
+      "id": "blk_839bfe8ecc68472b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 1,
+      "content": "Only in Nevada do we instinctively hold our breath driving through Cave Rock at Lake Tahoe like there is an Olympic gold medal waiting on the other side. It does not matter if you are 8 or 80. You see that giant volcanic rock formation coming on Highway 50, take one massive inhale, and suddenly you are fighting for your life along the shoreline.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664735,
+      "updatedAt": 1795691664735
+    },
+    {
+      "id": "blk_84013018aa994abe",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 38,
+      "content": "Everyone stayed calm and gave Nevada&#39;s state animal plenty of space, and once the sheep finished their afternoon snack, they marched back up the rocky hillside in single file.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664772,
+      "updatedAt": 1795691664772
     },
     {
       "id": "blk_854e32a356e54e2a",
@@ -371,6 +1296,57 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_87e86083993c4749",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 0,
+      "content": "",
+      "imageId": "img_755d71cbdccf40f7",
+      "imageCaption": "",
+      "imageWidth": 2158,
+      "imageHeight": 1984,
+      "isMarked": false,
+      "createdAt": 1795691664734,
+      "updatedAt": 1795691664734
+    },
+    {
+      "id": "blk_8c5c9692311141cc",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 19,
+      "content": "Luna has since passed away, but she spent five love-filled years with the family who gave her a second chance in the Silver State.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664753,
+      "updatedAt": 1795691664753
+    },
+    {
+      "id": "blk_8db03606f5c1458b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 25,
+      "content": "Rural Nevada does not escape, either. You drive three hours down Highway 50, the Loneliest Road in America, looking for quiet desert views and sagebrush. Then you meet a single-lane stretch with a pilot car at the front. Twenty cars wait in line with the AC blasting. Everybody has the same giant water jug on the passenger seat. Everyone eats gas station beef jerky out of sheer necessity.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664759,
+      "updatedAt": 1795691664759
+    },
+    {
+      "id": "blk_8f20516effe347ed",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 102,
+      "content": "Maleaha disappeared from Las Vegas, Nevada on November 9, 2026, and was last seen near the 700 block of North Pecos Road in Clark County. She is 5 feet 4 inches tall, weighs 110 pounds, and has brown eyes and brown hair. She is currently listed as a runaway.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664836,
+      "updatedAt": 1795691664836
+    },
+    {
       "id": "blk_8f37130a304d4216",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -384,6 +1360,18 @@
       "isMarked": false,
       "createdAt": 1796207050070,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_8f3ea83bfcaa48aa",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 49,
+      "content": "November 24, 2026 brought the Beaver Moon to its exact full phase at 6 53 AM Pacific Time across the Silver State.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664783,
+      "updatedAt": 1795691664783
     },
     {
       "id": "blk_93242ee26f3c4a05",
@@ -401,6 +1389,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_934acfb259bf4b24",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 51,
+      "content": "There was another remarkable detail above Nevada&#39;s dark skies. The Full Moon also made a close apparent approach to the Pleiades star cluster on November 24, creating a dazzling sight over the Great Basin.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664785,
+      "updatedAt": 1795691664785
+    },
+    {
       "id": "blk_948b960830634331",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -413,6 +1413,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_9a277779000c44a7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 113,
+      "content": "Last Seen - Fernley, Nevada",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664847,
+      "updatedAt": 1795691664847
+    },
+    {
       "id": "blk_9ba721896a2b456b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -423,6 +1435,18 @@
       "isMarked": false,
       "createdAt": 1796206466787,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_9c898c1d34464fc3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 10,
+      "content": "The night before Thanksgiving has traditionally been one of the biggest bar nights of the year across Nevada. UNR and UNLV students return home, old friends reunite, and local spots from Midtown Reno to Fremont Street in Las Vegas become unofficial high school reunions. But times are changing in the Silver State. According to Gallup, just 50 percent of Americans ages 18 to 34 reported drinking alcohol in 2025, compared to 72 percent in the early 2000s.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664744,
+      "updatedAt": 1795691664744
     },
     {
       "id": "blk_9d0c1b4c10ba434b",
@@ -440,6 +1464,21 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_9deca289948d46c2",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 55,
+      "content": "",
+      "imageId": "img_8517f39088e24524",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664789,
+      "updatedAt": 1795691664789
+    },
+    {
       "id": "blk_a17404ff0a8f44ec",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -455,6 +1494,33 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_a2965363d7ed44a5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 61,
+      "content": "",
+      "imageId": "img_8051ddf05b9a4280",
+      "imageCaption": "",
+      "imageWidth": 2400,
+      "imageHeight": 1792,
+      "isMarked": false,
+      "createdAt": 1795691664795,
+      "updatedAt": 1795691664795
+    },
+    {
+      "id": "blk_a434b0056b184a72",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 52,
+      "content": "They only appeared close together from our viewpoint on Earth, while the stars of the Pleiades remain light-years beyond our Moon.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664786,
+      "updatedAt": 1795691664786
+    },
+    {
       "id": "blk_a583890bf86f468a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -465,6 +1531,18 @@
       "isMarked": false,
       "createdAt": 1796206438477,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_a5e9c967d9584229",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 36,
+      "content": "Families were enjoying lunch at Hemenway Park in Boulder City, Nevada when dozens of desert bighorn sheep climbed down from the rugged River Mountains onto the grass.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664770,
+      "updatedAt": 1795691664770
     },
     {
       "id": "blk_a65c127e25f04c1b",
@@ -479,6 +1557,96 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_a6c27278447a4663",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 29,
+      "content": "724 PM I just wanted to mention that peak wind for the most populated areas from Sparks and Reno south through Carson City and Minden is going to be early in the morning, between 1 and 5 AM. Most of you will be sleeping and wake up in the morning wondering what storm hit. If you wake up without power, that is why. If you wake up with power, count your blessings and enjoy the turkey! This is not expected to be a major storm for the Silver State, but power outages along the Sierra foothills are likely tonight and sporadic outages across the valleys will also occur.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664763,
+      "updatedAt": 1795691664763
+    },
+    {
+      "id": "blk_aacde99b70544a27",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 8,
+      "content": "Drive responsibly across the Silver State. You do not want your Thanksgiving dinner served through a small rectangular opening in a metal door.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664742,
+      "updatedAt": 1795691664742
+    },
+    {
+      "id": "blk_ac487a2f549d4e6a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 30,
+      "content": "For the Lake Tahoe basin and Washoe Valley, peak downslope winds are going to occur between 10 PM and 1 AM. Winds will also increase along I-580 and near Gardnerville earlier this evening into the night. It is already gusting to 55 mph near Incline Village as of 8 PM.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664764,
+      "updatedAt": 1795691664764
+    },
+    {
+      "id": "blk_b004a5b7385643da",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 15,
+      "content": "Lori started feeding Luna and built her a warm, insulated shelter outside to protect her from the chilly Sierra Nevada nights. She wanted to bring her inside right away, but she already had two senior pets and was not sure how they would get along.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664749,
+      "updatedAt": 1795691664749
+    },
+    {
+      "id": "blk_b48830da62d641d5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 16,
+      "content": "Then, two months later, Luna finally stepped through the door and never wanted to leave again.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664750,
+      "updatedAt": 1795691664750
+    },
+    {
+      "id": "blk_b52704b984564f50",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 12,
+      "content": "",
+      "imageId": "img_443789bfa7b74975",
+      "imageCaption": "",
+      "imageWidth": 2752,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1795691664746,
+      "updatedAt": 1795691664746
+    },
+    {
+      "id": "blk_b73a78f7d1aa4178",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 68,
+      "content": "",
+      "imageId": "img_d54b50af4daa4563",
+      "imageCaption": "",
+      "imageWidth": 1536,
+      "imageHeight": 2752,
+      "isMarked": false,
+      "createdAt": 1795691664802,
+      "updatedAt": 1795691664802
+    },
+    {
       "id": "blk_b85c907775f3449f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -489,6 +1657,54 @@
       "isMarked": false,
       "createdAt": 1796207598622,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_b8f775a48b424b39",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 92,
+      "content": "#Nevada #SilverState #NevadaLife #ExploreNevada #OnlyInNevada",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664826,
+      "updatedAt": 1795691664826
+    },
+    {
+      "id": "blk_bae2acbf68d04731",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 70,
+      "content": "Look at the striking contrast across Nevada. From the vast expanses of the Great Basin and the Mojave Desert to rugged north-south mountain ranges, there is so much to discover in one view.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664804,
+      "updatedAt": 1795691664804
+    },
+    {
+      "id": "blk_bb267f0492d84b39",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 86,
+      "content": "Northern Nevada and the Tahoe Basin feel like another planet, with alpine pine forests, snow-covered Sierra Nevada peaks, Lake Tahoe, and cool mountain air in Reno and Carson City.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664820,
+      "updatedAt": 1795691664820
+    },
+    {
+      "id": "blk_bb5ae4dc91c94958",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 85,
+      "content": "The Las Vegas Valley is all about big-city life, world-famous entertainment, growing suburbs, scorching summers, and neon lights that never sleep.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664819,
+      "updatedAt": 1795691664819
     },
     {
       "id": "blk_bc05b0c1a6794799",
@@ -533,6 +1749,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_bd96bbb1547843f4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 124,
+      "content": "The flames are only part of the danger. Where high winds carry toxic ash and hazardous airborne particles across Reno and Sparks could become the bigger threat.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664858,
+      "updatedAt": 1795691664858
+    },
+    {
       "id": "blk_bdf8973301564cea",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -546,6 +1774,153 @@
       "isMarked": false,
       "createdAt": 1796206980461,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_beb5e8b9602a448d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 62,
+      "content": "The Las Vegas Strip walkway and bridge network is a desert heat solution so smart that urban planners still study it. Along Nevada&#39;s most famous boulevard, a web of air-conditioned casino corridors, indoor shopping skybridges, and elevated pedestrian overpasses links mega-resorts across miles of the Mojave Desert. You can stroll to dinner, a show, a spa, or a casino floor without ever braving the blazing Nevada sun.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664796,
+      "updatedAt": 1795691664796
+    },
+    {
+      "id": "blk_bf2e668e3da14ecf",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 22,
+      "content": "A road construction map of Nevada would not need a legend. There is no green anywhere on it. Every county, every highway, and every desert stretch has orange cones lined up for miles. The Silver State has two seasons, triple-digit summer heat and road construction, and they overlap all year long. Nobody in Nevada is surprised anymore.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664756,
+      "updatedAt": 1795691664756
+    },
+    {
+      "id": "blk_bf7b1412e3884a10",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 103,
+      "content": "Anyone across the Las Vegas Valley or the Silver State with information about her whereabouts is urged to contact the Las Vegas Metropolitan Police Department at 702-828-3111 and reference case LLV261100030784.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664837,
+      "updatedAt": 1795691664837
+    },
+    {
+      "id": "blk_bff80ef02cea492b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 71,
+      "content": "You can spot major cities like Las Vegas, Henderson, Reno, North Las Vegas, Sparks, Carson City, and Elko.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664805,
+      "updatedAt": 1795691664805
+    },
+    {
+      "id": "blk_c0a60c79e9d84649",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 97,
+      "content": "#Nevada #LasVegas #Interstate15 #SilverState #ThanksgivingTraffic",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664831,
+      "updatedAt": 1795691664831
+    },
+    {
+      "id": "blk_c0be4ecbf7dc4abe",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 123,
+      "content": "FEMA has issued federal emergency declarations to support shelter, food, and response operations for displaced Nevada residents.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664857,
+      "updatedAt": 1795691664857
+    },
+    {
+      "id": "blk_c2e5ff0c03014a67",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 60,
+      "content": "Nevada has plenty of classics that make sense. Late-night shrimp cocktails make sense. Basque sheepherder bread makes sense. Picon Punch makes no sense on paper, and that is why it fits so well. It tastes like sagebrush evenings, neon signs, and a warm wooden barstool. Some traditions are best left unexplained, and a cold glass with a lemon twist is one of them.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664794,
+      "updatedAt": 1795691664794
+    },
+    {
+      "id": "blk_c3e185933ef84561",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 21,
+      "content": "",
+      "imageId": "img_67b3ad44b5fd49c7",
+      "imageCaption": "",
+      "imageWidth": 1856,
+      "imageHeight": 2302,
+      "isMarked": false,
+      "createdAt": 1795691664755,
+      "updatedAt": 1795691664755
+    },
+    {
+      "id": "blk_c5507a8e56974af4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 116,
+      "content": "#Nevada #Fernley #LyonCounty #SilverState #MissingPerson",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664850,
+      "updatedAt": 1795691664850
+    },
+    {
+      "id": "blk_c5e570a9c31c4a46",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 94,
+      "content": "OVER 800,000 NEVADA TRAVELERS. ONE VERY SLOW INTERSTATE 15.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664828,
+      "updatedAt": 1795691664828
+    },
+    {
+      "id": "blk_c5fcaacb7b6049a3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 83,
+      "content": "Drive from Laughlin to Elko, and it feels like you have crossed into a completely different state.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664817,
+      "updatedAt": 1795691664817
+    },
+    {
+      "id": "blk_c92a485a7c234f48",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 31,
+      "content": "This map shows max wind gusts on the HRRR model from now through 6 AM on Thanksgiving morning. Max gusts could be plus or minus a few mph for any location.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664765,
+      "updatedAt": 1795691664765
     },
     {
       "id": "blk_cb1feb2d40664dd3",
@@ -563,6 +1938,69 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_cc1a0f2b3df14191",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 63,
+      "content": "The modern network took shape in the early 1990s. As massive resorts rose along Las Vegas Boulevard, Clark County opened the first elevated pedestrian footbridges at the Tropicana intersection in 1993 to keep crowds moving safely above traffic. Resorts quickly took the idea indoors, building climate-controlled skybridges and free trams that connect entire clusters of properties, from Mandalay Bay through Luxor to Excalibur, and from Park MGM and ARIA to Vdara, The Cosmopolitan, and Bellagio.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664797,
+      "updatedAt": 1795691664797
+    },
+    {
+      "id": "blk_d06efca778d04e11",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "image",
+      "order": 34,
+      "content": "",
+      "imageId": "img_90f874dea2e24012",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1795691664768,
+      "updatedAt": 1795691664768
+    },
+    {
+      "id": "blk_d1551fe393b8423a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 23,
+      "content": "The pattern is easy to spot. You leave the house with a plan. You hit the first orange sign about four minutes later near the Reno Spaghetti Bowl or along I-15 in Las Vegas. The sign says Road Work Ahead. It does not say how far ahead. It might be one mile. It might be until the next decade. A flagger in a neon vest waves you down and gives a small nod. You nod back. The two of you are now old friends.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664757,
+      "updatedAt": 1795691664757
+    },
+    {
+      "id": "blk_d17ae2923d294e9e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 75,
+      "content": "Major Lakes &amp; Natural Features - Lake Tahoe, Lake Mead, Pyramid Lake, Ruby Mountains, Red Rock Canyon",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664809,
+      "updatedAt": 1795691664809
+    },
+    {
+      "id": "blk_d60569af4276491c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 82,
+      "content": "Nevada might be five different worlds all rolled into one state.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664816,
+      "updatedAt": 1795691664816
+    },
+    {
       "id": "blk_d68f2efe3a0b4a72",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -573,6 +2011,18 @@
       "isMarked": false,
       "createdAt": 1796206634438,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_d8a45de268e546b5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 44,
+      "content": "With ongoing habitat restoration and water conservation agreements moving forward, Nevada is helping ensure its signature native trout continues to reclaim its ancestral waters.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664778,
+      "updatedAt": 1795691664778
     },
     {
       "id": "blk_d9161aa6418a421e",
@@ -587,6 +2037,54 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_dab6a74888eb4fe3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 3,
+      "content": "Then you burst back into the bright Sierra sunshine gasping like you just surfaced from the bottom of Lake Tahoe. You have accomplished absolutely nothing, but somehow you feel like a champion.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664737,
+      "updatedAt": 1795691664737
+    },
+    {
+      "id": "blk_db170d63af314b65",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 79,
+      "content": "Weather - Clear skies with light scattered high clouds",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664813,
+      "updatedAt": 1795691664813
+    },
+    {
+      "id": "blk_dc36ddbcc9694830",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 59,
+      "content": "Ordering it at the counter is its own ritual. The bartender never asks for measurements. They just pour Amer Picon-style amaro, grenadine, club soda, a twist of lemon, and a float of brandy like a local secret. Nobody has agreed on the exact recipe in decades, and nobody really wants to.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664793,
+      "updatedAt": 1795691664793
+    },
+    {
+      "id": "blk_de8abf5f76544a17",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 42,
+      "content": "Across Nevada, Tribal Nations like the Pyramid Lake Paiute Tribe and conservation partners are expanding efforts to restore native trout habitats, reconnect spawning streams, and protect Pyramid Lake and the Truckee River watershed.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664776,
+      "updatedAt": 1795691664776
+    },
+    {
       "id": "blk_def35e8a1c834b18",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -599,6 +2097,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_e18a17b7368e4769",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 40,
+      "content": "Lahontan cutthroat trout are getting a major boost to return to the Nevada waters where they once thrived!",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664774,
+      "updatedAt": 1795691664774
+    },
+    {
       "id": "blk_e3ed8d2dc23b4523",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -609,6 +2119,42 @@
       "isMarked": false,
       "createdAt": 1796206980462,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_e518ff24521048ce",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 4,
+      "content": "Nobody knows who started this ridiculous tradition, but every Nevadan understands the rules. You hold your breath inside Cave Rock. No exceptions.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664738,
+      "updatedAt": 1795691664738
+    },
+    {
+      "id": "blk_e5fe6220d6b04b20",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 37,
+      "content": "The curious herd wandered right past the picnic tables overlooking Lake Mead, grazing on the green lawn and cooling off by the sprinklers as visitors watched in amazement.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664771,
+      "updatedAt": 1795691664771
+    },
+    {
+      "id": "blk_eaf7637dcb3f4464",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 109,
+      "content": "Please pause and help spread this Nevada missing child alert with your friends, neighbors, and local community groups.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664843,
+      "updatedAt": 1795691664843
     },
     {
       "id": "blk_eb8bb0b2beb24cc1",
@@ -626,6 +2172,54 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_f0479b77277c4111",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 73,
+      "content": "Location - Nevada, USA",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664807,
+      "updatedAt": 1795691664807
+    },
+    {
+      "id": "blk_f5eda95f16874124",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 87,
+      "content": "Central Nevada along Highway 50 brings wide-open Great Basin sagebrush, historic mining towns, dark starry skies, and the Loneliest Road in America.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664821,
+      "updatedAt": 1795691664821
+    },
+    {
+      "id": "blk_f69bae17c5f24556",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 33,
+      "content": "Also, rough waves on Lake Tahoe and strong crosswinds along I-580 will make early morning travel tricky for high-profile vehicles. We will be covering conditions early in the Reno area. #nvwx #weather #nevada 11-25-26 -Benjamin J",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664767,
+      "updatedAt": 1795691664767
+    },
+    {
+      "id": "blk_f9aa524a4a214a88",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 110,
+      "content": "MISSING PERSON DETAILS",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664844,
+      "updatedAt": 1795691664844
+    },
+    {
       "id": "blk_faa4b92779c446f8",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -636,6 +2230,30 @@
       "isMarked": true,
       "createdAt": 1796207285104,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_fb103a09556f412a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 104,
+      "content": "#Missing #MissingTeen #LasVegas #Nevada #SilverState #PleaseShare",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664838,
+      "updatedAt": 1795691664838
+    },
+    {
+      "id": "blk_fe4910fbf2f24557",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_6f2e294691684385",
+      "type": "text",
+      "order": 6,
+      "content": "Nevada State Police Highway Patrol has officially entered Thanksgiving ninja mode. For the next few days, troopers along I-15 and I-80 will be disguised as NDOT orange cones, desert bighorn sheep, giant sagebrush tumbleweeds and abandoned Maverik bags. Some will emerge from behind billboards on Highway 50. Others will simply drop out of the Sierra sky. One has reportedly been living inside a Las Vegas construction barrel since Monday.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1795691664740,
+      "updatedAt": 1795691664740
     }
   ],
   "folders": [
@@ -706,6 +2324,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_03e3600c430b4392",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795691922097_efd73529.png",
+      "title": "img_1795691922097_efd73529",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 4492306,
+      "storagePath": "github:media/img_03e3600c430b4392.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664743,
+      "updatedAt": 1795691664743,
+      "deletedAt": null
+    },
+    {
       "id": "img_06bccaeeb6454a83",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161521.webp",
@@ -723,6 +2362,27 @@
       "uploadStatus": "uploaded",
       "createdAt": 1796187579507,
       "updatedAt": 1796187579507,
+      "deletedAt": null
+    },
+    {
+      "id": "img_0a247edbe4ac4145",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694480762_2916f9b8.png",
+      "title": "img_1795694480762_2916f9b8",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1984,
+      "height": 2170,
+      "sizeBytes": 7232282,
+      "storagePath": "github:media/img_0a247edbe4ac4145.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664815,
+      "updatedAt": 1795691664815,
       "deletedAt": null
     },
     {
@@ -766,6 +2426,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_147cf051b75c4419",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694650526_796f2d7e.png",
+      "title": "img_1795694650526_796f2d7e",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1568,
+      "height": 2666,
+      "sizeBytes": 4869137,
+      "storagePath": "github:media/img_147cf051b75c4419.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664851,
+      "updatedAt": 1795691664851,
+      "deletedAt": null
+    },
+    {
       "id": "img_150f6854a4a74acc",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161680.jpg",
@@ -783,6 +2464,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207050049,
       "updatedAt": 1796207050049,
+      "deletedAt": null
+    },
+    {
+      "id": "img_18ec70d40aad4549",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692120494_a2de775e.png",
+      "title": "img_1795692120494_a2de775e",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1844,
+      "height": 2304,
+      "sizeBytes": 4721673,
+      "storagePath": "github:media/img_18ec70d40aad4549.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664773,
+      "updatedAt": 1795691664773,
       "deletedAt": null
     },
     {
@@ -822,6 +2524,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796206980441,
       "updatedAt": 1796206980441,
+      "deletedAt": null
+    },
+    {
+      "id": "img_229ce1f6e1fa4eb2",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692178782_aae939c5.png",
+      "title": "img_1795692178782_aae939c5",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1846,
+      "height": 2304,
+      "sizeBytes": 4307364,
+      "storagePath": "github:media/img_229ce1f6e1fa4eb2.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664781,
+      "updatedAt": 1795691664781,
       "deletedAt": null
     },
     {
@@ -924,6 +2647,48 @@
       "deletedAt": null
     },
     {
+      "id": "img_3eafc69fb7d44179",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694614021_6d769c06.png",
+      "title": "img_1795694614021_6d769c06",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1844,
+      "height": 2304,
+      "sizeBytes": 2540768,
+      "storagePath": "github:media/img_3eafc69fb7d44179.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664839,
+      "updatedAt": 1795691664839,
+      "deletedAt": null
+    },
+    {
+      "id": "img_443789bfa7b74975",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795691950109_a3c8e554.png",
+      "title": "img_1795691950109_a3c8e554",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2752,
+      "height": 1536,
+      "sizeBytes": 2882871,
+      "storagePath": "github:media/img_443789bfa7b74975.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664746,
+      "updatedAt": 1795691664746,
+      "deletedAt": null
+    },
+    {
       "id": "img_494e40e2f15247ac",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161688.jpg",
@@ -981,6 +2746,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207285069,
       "updatedAt": 1796207285069,
+      "deletedAt": null
+    },
+    {
+      "id": "img_67b3ad44b5fd49c7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795691980186_fc5f2c86.png",
+      "title": "img_1795691980186_fc5f2c86",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1856,
+      "height": 2302,
+      "sizeBytes": 955532,
+      "storagePath": "github:media/img_67b3ad44b5fd49c7.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664755,
+      "updatedAt": 1795691664755,
       "deletedAt": null
     },
     {
@@ -1102,6 +2888,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_755d71cbdccf40f7",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795691688125_f64eb516.png",
+      "title": "img_1795691688125_f64eb516",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2158,
+      "height": 1984,
+      "sizeBytes": 3044053,
+      "storagePath": "github:media/img_755d71cbdccf40f7.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664734,
+      "updatedAt": 1795691664734,
+      "deletedAt": null
+    },
+    {
       "id": "img_75f69f410e904f74",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161491.png",
@@ -1118,6 +2925,27 @@
       "uploadStatus": "uploaded",
       "createdAt": 1796198570480,
       "updatedAt": 1796198570480,
+      "deletedAt": null
+    },
+    {
+      "id": "img_76623c6e521f4122",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795691722344_b7de17b3.png",
+      "title": "img_1795691722344_b7de17b3",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 4616499,
+      "storagePath": "github:media/img_76623c6e521f4122.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664739,
+      "updatedAt": 1795691664739,
       "deletedAt": null
     },
     {
@@ -1138,6 +2966,90 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207362040,
       "updatedAt": 1796207362040,
+      "deletedAt": null
+    },
+    {
+      "id": "img_8051ddf05b9a4280",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692214297_2cf299af.png",
+      "title": "img_1795692214297_2cf299af",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2400,
+      "height": 1792,
+      "sizeBytes": 5655280,
+      "storagePath": "github:media/img_8051ddf05b9a4280.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664795,
+      "updatedAt": 1795691664795,
+      "deletedAt": null
+    },
+    {
+      "id": "img_82a384a05364437c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694541053_219e49ec.png",
+      "title": "img_1795694541053_219e49ec",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 3081016,
+      "storagePath": "github:media/img_82a384a05364437c.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664834,
+      "updatedAt": 1795691664834,
+      "deletedAt": null
+    },
+    {
+      "id": "img_84416d0a080e4b89",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692146464_a8ba1270.png",
+      "title": "img_1795692146464_a8ba1270",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 4215436,
+      "storagePath": "github:media/img_84416d0a080e4b89.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664779,
+      "updatedAt": 1795691664779,
+      "deletedAt": null
+    },
+    {
+      "id": "img_8517f39088e24524",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692196444_736480bb.png",
+      "title": "img_1795692196444_736480bb",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 4643271,
+      "storagePath": "github:media/img_8517f39088e24524.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664789,
+      "updatedAt": 1795691664789,
       "deletedAt": null
     },
     {
@@ -1177,6 +3089,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1796198570185,
       "updatedAt": 1796198570185,
+      "deletedAt": null
+    },
+    {
+      "id": "img_90f874dea2e24012",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692069876_4658bf51.png",
+      "title": "img_1795692069876_4658bf51",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 5876490,
+      "storagePath": "github:media/img_90f874dea2e24012.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664768,
+      "updatedAt": 1795691664768,
       "deletedAt": null
     },
     {
@@ -1259,6 +3192,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_aee002131f63475e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694511402_f16e0208.png",
+      "title": "img_1795694511402_f16e0208",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2374,
+      "sizeBytes": 4894024,
+      "storagePath": "github:media/img_aee002131f63475e.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664827,
+      "updatedAt": 1795691664827,
+      "deletedAt": null
+    },
+    {
       "id": "img_b5edd33cf89f414b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161690.jpg",
@@ -1299,6 +3253,69 @@
       "deletedAt": null
     },
     {
+      "id": "img_d54b50af4daa4563",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692270197_a003ab04.png",
+      "title": "img_1795692270197_a003ab04",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1536,
+      "height": 2752,
+      "sizeBytes": 5494059,
+      "storagePath": "github:media/img_d54b50af4daa4563.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664802,
+      "updatedAt": 1795691664802,
+      "deletedAt": null
+    },
+    {
+      "id": "img_d75cbd235347465e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694666130_a02f0a9a.png",
+      "title": "img_1795694666130_a02f0a9a",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2400,
+      "height": 1788,
+      "sizeBytes": 5380964,
+      "storagePath": "github:media/img_d75cbd235347465e.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664860,
+      "updatedAt": 1795691664860,
+      "deletedAt": null
+    },
+    {
+      "id": "img_d88a54d020bf4635",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692244382_e6efdaec.png",
+      "title": "img_1795692244382_e6efdaec",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1984,
+      "height": 2150,
+      "sizeBytes": 3954776,
+      "storagePath": "github:media/img_d88a54d020bf4635.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664800,
+      "updatedAt": 1795691664800,
+      "deletedAt": null
+    },
+    {
       "id": "img_da8fa4a60f7e40e6",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161678.jpg",
@@ -1316,6 +3333,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207005325,
       "updatedAt": 1796207005325,
+      "deletedAt": null
+    },
+    {
+      "id": "img_e1d8286f57124731",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795694527302_c2be89fe.png",
+      "title": "img_1795694527302_c2be89fe",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1536,
+      "height": 2728,
+      "sizeBytes": 1900251,
+      "storagePath": "github:media/img_e1d8286f57124731.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664832,
+      "updatedAt": 1795691664832,
       "deletedAt": null
     },
     {
@@ -1355,6 +3393,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207210029,
       "updatedAt": 1796207210029,
+      "deletedAt": null
+    },
+    {
+      "id": "img_f3e82610a0fd4249",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1795692001577_fb868969.png",
+      "title": "img_1795692001577_fb868969",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 5885943,
+      "storagePath": "github:media/img_f3e82610a0fd4249.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1795691664762,
+      "updatedAt": 1795691664762,
       "deletedAt": null
     },
     {
@@ -1404,7 +3463,7 @@
     "githubBackupDisconnected": false,
     "language": "en",
     "createdAt": 1796127069988,
-    "updatedAt": 1796292958060
+    "updatedAt": 1796301337151
   },
   "mediaIndex": {
     "img_009e72da72af4c46": {
@@ -1412,10 +3471,20 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 757993
     },
+    "img_03e3600c430b4392": {
+      "path": "media/img_03e3600c430b4392.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4492306
+    },
     "img_06bccaeeb6454a83": {
       "path": "media/img_06bccaeeb6454a83.webp",
       "mimeType": "image/webp",
       "sizeBytes": 505542
+    },
+    "img_0a247edbe4ac4145": {
+      "path": "media/img_0a247edbe4ac4145.png",
+      "mimeType": "image/png",
+      "sizeBytes": 7232282
     },
     "img_0ff4cc1eefc24c2a": {
       "path": "media/img_0ff4cc1eefc24c2a.jpg",
@@ -1427,10 +3496,20 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 1159481
     },
+    "img_147cf051b75c4419": {
+      "path": "media/img_147cf051b75c4419.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4869137
+    },
     "img_150f6854a4a74acc": {
       "path": "media/img_150f6854a4a74acc.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 712803
+    },
+    "img_18ec70d40aad4549": {
+      "path": "media/img_18ec70d40aad4549.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4721673
     },
     "img_1d47992ce953407a": {
       "path": "media/img_1d47992ce953407a.jpg",
@@ -1441,6 +3520,11 @@
       "path": "media/img_223977ee1a8148ce.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 990889
+    },
+    "img_229ce1f6e1fa4eb2": {
+      "path": "media/img_229ce1f6e1fa4eb2.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4307364
     },
     "img_24c5c5e04c244ded": {
       "path": "media/img_24c5c5e04c244ded.jpg",
@@ -1467,6 +3551,16 @@
       "mimeType": "image/webp",
       "sizeBytes": 541836
     },
+    "img_3eafc69fb7d44179": {
+      "path": "media/img_3eafc69fb7d44179.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2540768
+    },
+    "img_443789bfa7b74975": {
+      "path": "media/img_443789bfa7b74975.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2882871
+    },
     "img_494e40e2f15247ac": {
       "path": "media/img_494e40e2f15247ac.jpg",
       "mimeType": "image/jpeg",
@@ -1481,6 +3575,11 @@
       "path": "media/img_5c640bd9887d467e.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 1280937
+    },
+    "img_67b3ad44b5fd49c7": {
+      "path": "media/img_67b3ad44b5fd49c7.png",
+      "mimeType": "image/png",
+      "sizeBytes": 955532
     },
     "img_68d517929dbd4c54": {
       "path": "media/img_68d517929dbd4c54.png",
@@ -1512,15 +3611,45 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 656273
     },
+    "img_755d71cbdccf40f7": {
+      "path": "media/img_755d71cbdccf40f7.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3044053
+    },
     "img_75f69f410e904f74": {
       "path": "media/img_75f69f410e904f74.png",
       "mimeType": "image/png",
       "sizeBytes": 3065500
     },
+    "img_76623c6e521f4122": {
+      "path": "media/img_76623c6e521f4122.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4616499
+    },
     "img_7eb7acd4a6e341c7": {
       "path": "media/img_7eb7acd4a6e341c7.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 933739
+    },
+    "img_8051ddf05b9a4280": {
+      "path": "media/img_8051ddf05b9a4280.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5655280
+    },
+    "img_82a384a05364437c": {
+      "path": "media/img_82a384a05364437c.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3081016
+    },
+    "img_84416d0a080e4b89": {
+      "path": "media/img_84416d0a080e4b89.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4215436
+    },
+    "img_8517f39088e24524": {
+      "path": "media/img_8517f39088e24524.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4643271
     },
     "img_89e9d700132c4723": {
       "path": "media/img_89e9d700132c4723.jpg",
@@ -1531,6 +3660,11 @@
       "path": "media/img_8c4efd77e1ff40a3.png",
       "mimeType": "image/png",
       "sizeBytes": 3595022
+    },
+    "img_90f874dea2e24012": {
+      "path": "media/img_90f874dea2e24012.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5876490
     },
     "img_9e55651271304d5d": {
       "path": "media/img_9e55651271304d5d.jpg",
@@ -1552,6 +3686,11 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 984193
     },
+    "img_aee002131f63475e": {
+      "path": "media/img_aee002131f63475e.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4894024
+    },
     "img_b5edd33cf89f414b": {
       "path": "media/img_b5edd33cf89f414b.jpg",
       "mimeType": "image/jpeg",
@@ -1562,10 +3701,30 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 341562
     },
+    "img_d54b50af4daa4563": {
+      "path": "media/img_d54b50af4daa4563.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5494059
+    },
+    "img_d75cbd235347465e": {
+      "path": "media/img_d75cbd235347465e.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5380964
+    },
+    "img_d88a54d020bf4635": {
+      "path": "media/img_d88a54d020bf4635.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3954776
+    },
     "img_da8fa4a60f7e40e6": {
       "path": "media/img_da8fa4a60f7e40e6.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 831408
+    },
+    "img_e1d8286f57124731": {
+      "path": "media/img_e1d8286f57124731.png",
+      "mimeType": "image/png",
+      "sizeBytes": 1900251
     },
     "img_ef710b1b6e08475b": {
       "path": "media/img_ef710b1b6e08475b.jpg",
@@ -1576,6 +3735,11 @@
       "path": "media/img_f18c3f8783cd4277.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 757993
+    },
+    "img_f3e82610a0fd4249": {
+      "path": "media/img_f3e82610a0fd4249.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5885943
     },
     "img_fa9872fc48dc4645": {
       "path": "media/img_fa9872fc48dc4645.webp",
