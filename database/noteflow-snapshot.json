@@ -1,8 +1,59 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-03T16:56:21.160Z",
+  "exportedAt": "2026-12-03T16:57:55.639Z",
   "notes": [
+    {
+      "id": "note_003d36c84b1f4671",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "title": "Nevada30/11/26",
+      "description": "no caption",
+      "tags": [],
+      "isFavorite": false,
+      "isArchived": false,
+      "coverImageId": "img_6a680578e1b84d84",
+      "imageCount": 15,
+      "textCount": 15,
+      "syncStatus": "synced",
+      "noteDate": "2026-11-30",
+      "isDraft": false,
+      "importSourceHash": "hrn_da815q",
+      "createdAt": 1796027394889,
+      "updatedAt": 1796028053816,
+      "deletedAt": null
+    },
+    {
+      "id": "note_07cbd9a3b48f4faa",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "title": "south carolina 30/11/26",
+      "description": "WOW! The massive Thanksgiving storm system stretches over 2,000 miles wide from the Midwest straight across South Carolina and out into the Atlantic, bringing heavy rain, gusty winds and high-tide coastal flooding from H",
+      "tags": [],
+      "isFavorite": false,
+      "isArchived": false,
+      "coverImageId": "img_0049fafc41d04414",
+      "imageCount": 12,
+      "textCount": 12,
+      "syncStatus": "synced",
+      "noteDate": "2026-11-30",
+      "isDraft": false,
+      "importSourceHash": "hrn_b1bzui",
+      "createdAt": 1796039464688,
+      "updatedAt": 1796317063560,
+      "deletedAt": null,
+      "photoExportPreset": {
+        "fileNamePattern": "",
+        "format": "original",
+        "resizeMode": "original",
+        "customWidth": null,
+        "customHeight": null,
+        "lockAspectRatio": true,
+        "scalePercent": 100,
+        "targetSizeValue": null,
+        "targetSizeUnit": "KB",
+        "includeMetadata": true,
+        "customMetadata": null
+      }
+    },
     {
       "id": "note_1e3cfa263d4a4a9b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
@@ -141,6 +192,45 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_041f49b684f248b2",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 22,
+      "content": "",
+      "imageId": "img_868c759dfc0f4225",
+      "imageCaption": "",
+      "imageWidth": 2816,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796039464710,
+      "updatedAt": 1796317063560
+    },
+    {
+      "id": "blk_05f76e5a0acc4ef6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 21,
+      "content": "43 YEARS AGO THIS SEASON, the Cabbage Patch Kids craze put South Carolina stores into a holiday frenzy. In late November and December of 1983, hundreds of shoppers lined up before dawn outside Kmart, Rich's and Sky City stores from Greenville to Charleston, desperate to get their hands on the hottest Christmas toy in America.<br><br>Most stores received shipments of only a few dozen to a couple hundred dolls at a time. Within minutes of the doors unlocking, the shelves were completely wiped out. Crowds surged down the aisles, shopping carts collided and local police had to step in to keep the peace among determined parents across the Palmetto State.<br><br>Who remembers braving the 1983 holiday crowds in South Carolina to track one down?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464709,
+      "updatedAt": 1796317063560
+    },
+    {
+      "id": "blk_08ae5e6442ba456f",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 3,
+      "content": "HURRICANE SEASON ENDS TOMORROW! 🌀 Across South Carolina, the Atlantic season officially wraps up on November 30 after six months of keeping a close eye on the coast from Hilton Head to Myrtle Beach.<br><br>Over the past 50 years, at least one tropical system has impacted the Palmetto State in seven out of every eight years, ranking South Carolina fifth in the nation for historical hurricane hits. While a tropical storm or hurricane has never made direct landfall on our coast later than October 31, late-season systems can still bring rough surf, heavy rain and coastal flooding.<br><br>Whether a season is quiet or active, hurricanes like Hugo, Matthew and Helene remind us that it only takes one storm to make an impact across the state!",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464691,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_09d7936b64424878",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -186,6 +276,36 @@
       "updatedAt": 1796108149188
     },
     {
+      "id": "blk_0ad2eaaf81f1487e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 12,
+      "content": "",
+      "imageId": "img_15f3360e513b468d",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2390,
+      "isMarked": false,
+      "createdAt": 1796027394901,
+      "updatedAt": 1796027394901
+    },
+    {
+      "id": "blk_0cae886892b649bd",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 16,
+      "content": "",
+      "imageId": "img_41ac7922e16044e5",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2392,
+      "isMarked": false,
+      "createdAt": 1796027394905,
+      "updatedAt": 1796027394905
+    },
+    {
       "id": "blk_0e2de1d12c6a4e2a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -210,6 +330,18 @@
       "updatedAt": 1796108149227
     },
     {
+      "id": "blk_0f7d20b59ee2437e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 25,
+      "content": "BREAKING: Punxsutawney Phil has reportedly been warned not to predict an early spring until he checks the weather in Nevada!<br><br>Phil might see his shadow and predict six more weeks of winter, but Nevadans already know the Sierra Nevada and Great Basin have their own weather forecast.<br><br>One minute it is warm Mojave sunshine in Las Vegas, the next minute it is snowing sideways over Tahoe and Reno!<br><br>At this point, even Phil needs a winter jacket, snow boots, and a backup plan for the Silver State.<br><br>#Nevada #PunxsutawneyPhil #GroundhogDay #SilverState #FunnyNews",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394914,
+      "updatedAt": 1796027394914
+    },
+    {
       "id": "blk_0fdb4d44bd6848f6",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -220,6 +352,21 @@
       "isMarked": false,
       "createdAt": 1796207394196,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_11858f1983544c1c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 28,
+      "content": "",
+      "imageId": "img_18a31950287e42b0",
+      "imageCaption": "",
+      "imageWidth": 2752,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796027394917,
+      "updatedAt": 1796027394917
     },
     {
       "id": "blk_12387a57c08b4e35",
@@ -336,6 +483,21 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_18fc105b9ce84c5a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 6,
+      "content": "",
+      "imageId": "img_399005cc476c49f4",
+      "imageCaption": "",
+      "imageWidth": 2400,
+      "imageHeight": 1792,
+      "isMarked": false,
+      "createdAt": 1796039464694,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_1abeb987d3744085",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -360,6 +522,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_1e4449cdbf19424c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 17,
+      "content": "It's getting a little frustrating watching top transfer portal players sign with other teams while the Gamecocks remain relatively quiet. It's hard not to worry about what this roster is going to look like in Columbia next season.<br><br>Are you concerned about South Carolina's offseason, or are you confident Coach Beamer and the staff will make the right moves?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464705,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_1e5dedcf06ba47d0",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -370,6 +544,21 @@
       "isMarked": false,
       "createdAt": 1795691664767,
       "updatedAt": 1796316660581
+    },
+    {
+      "id": "blk_216949a115744aae",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 20,
+      "content": "",
+      "imageId": "img_0b43c9b07c984c8d",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1796039464708,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_21a7759c392f4e0a",
@@ -453,6 +642,45 @@
       "updatedAt": 1796108149221
     },
     {
+      "id": "blk_28c602deb19e4cc9",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 2,
+      "content": "",
+      "imageId": "img_72f426a0dfc64214",
+      "imageCaption": "",
+      "imageWidth": 2016,
+      "imageHeight": 2086,
+      "isMarked": false,
+      "createdAt": 1796039464690,
+      "updatedAt": 1796317063560
+    },
+    {
+      "id": "blk_29bd80e8c78447a1",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 27,
+      "content": "Nevada state parks are some of the best adventures in the West, stretching from the Sierra Nevada peaks down to the Mojave Desert. The system covers canyons, alpine lakes, slot gorges, reservoirs, and mining history around every bend, with each park offering its own Silver State personality.<br><br>The story began in 1934 with Valley of Fire State Park near Overton, which became the oldest and largest state park in Nevada. Cathedral Gorge and Beaver Dam followed in 1935, preserving dramatic clay spires and remote washes while expanding opportunities for families to camp, fish, and hike.<br><br>Today, the Nevada Division of State Parks manages more than two dozen state parks, recreation areas, and historic sites across over 140,000 acres. That is a massive variety of terrain in a state many people picture as nothing but desert. Sand Harbor has crystal coves on Lake Tahoe, Valley of Fire has glowing red Aztec sandstone, and Berlin-Ichthyosaur preserves prehistoric marine fossils alongside a genuine mining ghost town.<br><br>Nevadans and travelers clearly love exploring them, with over 4.2 million visitors recorded across the system in 2025. Plenty of those guests are Las Vegas and Reno locals who drove a short distance and found a completely different landscape.<br><br>The parks offer something for every season. Summer brings boating on Lahontan Reservoir and Tahoe beaches, fall turns cottonwoods gold along the Carson River at Fort Churchill, and winter offers ice fishing at Wild Horse and snowshoeing at Spooner Lake. Spring fills desert trails with wildflowers and mild canyon weather.<br><br>Nevada has protected these natural and historic treasures for over ninety years. Pack a lunch, lace up your boots, and pick a Silver State park you have never seen.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394916,
+      "updatedAt": 1796027394916
+    },
+    {
+      "id": "blk_2b6f2c54f4cb4187",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 5,
+      "content": "Cruising down Highway 95 through historic Searchlight in Clark County Nevada, where an 1897 gold strike sparked a booming mining town in the heart of the Mojave Desert and still carries true Silver State history today",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394894,
+      "updatedAt": 1796027394894
+    },
+    {
       "id": "blk_2c78a737ef194c3a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_e3d327991c124bb4",
@@ -507,6 +735,21 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_31531404c00e4767",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 14,
+      "content": "",
+      "imageId": "img_0d6ab1f22eba43d6",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1796039464702,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_31e4b8c187b4455b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -537,6 +780,33 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_335a1092890243b8",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 26,
+      "content": "",
+      "imageId": "img_eb1fc8f3d7b0486d",
+      "imageCaption": "",
+      "imageWidth": 2752,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796027394915,
+      "updatedAt": 1796027394915
+    },
+    {
+      "id": "blk_33f1899b8c9e48da",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 29,
+      "content": "On my way to Las Vegas from Reno down Highway 95 across the Silver State. Stopped in Tonopah for some of my favorite Nevada pizza.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394918,
+      "updatedAt": 1796027394918
+    },
+    {
       "id": "blk_34079adcab6c486f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -565,6 +835,18 @@
       "isMarked": false,
       "createdAt": 1796207712804,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_3592ea1522ed4296",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 19,
+      "content": "A well-balanced South Carolina diet. What's missing from this fridge?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464707,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_36d6aa5a36e14bad",
@@ -621,6 +903,18 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_3c956c89233a4b27",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 13,
+      "content": "Dirt road commute through the Great Basin to the pie shop in Baker Nevada... The Rocky Mountain elk are thankful for the wild turkeys today! #pie #dirtroads #silverstate #nevada",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394902,
+      "updatedAt": 1796027394902
+    },
+    {
       "id": "blk_3cd2dcd8768e45f5",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -636,6 +930,18 @@
       "updatedAt": 1796108149210
     },
     {
+      "id": "blk_3e9148e45adf47ea",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 9,
+      "content": "Anyone in Anderson know what's going on at Imperial Grill on Clemson Boulevard right now? Are they permanently closed or will something else be moving into that spot soon? What's the latest update?<br><br>#AndersonSC #AndersonCountySC #UpstateSC #SouthCarolina #LocalNews #SCNews",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464697,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_3ebdaae96dc846e2",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -646,6 +952,21 @@
       "isMarked": false,
       "createdAt": 1795691664771,
       "updatedAt": 1796316660581
+    },
+    {
+      "id": "blk_3f2580180abd4aeb",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 8,
+      "content": "",
+      "imageId": "img_d3589f74c8d64c1c",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1796027394897,
+      "updatedAt": 1796027394897
     },
     {
       "id": "blk_4098dec32fe6413c",
@@ -685,6 +1006,21 @@
       "isMarked": false,
       "createdAt": 1796108149223,
       "updatedAt": 1796108149223
+    },
+    {
+      "id": "blk_42a2a479ec43487a",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 24,
+      "content": "",
+      "imageId": "img_bb54cee96bb64d54",
+      "imageCaption": "",
+      "imageWidth": 2752,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796027394913,
+      "updatedAt": 1796027394913
     },
     {
       "id": "blk_42d49ef201ac4974",
@@ -729,6 +1065,21 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_4874bbdb091b4e46",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 22,
+      "content": "",
+      "imageId": "img_06bb6444ea624dc5",
+      "imageCaption": "",
+      "imageWidth": 1536,
+      "imageHeight": 2728,
+      "isMarked": false,
+      "createdAt": 1796027394911,
+      "updatedAt": 1796027394911
+    },
+    {
       "id": "blk_4a21ce0ee11d41f0",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -757,6 +1108,21 @@
       "isMarked": false,
       "createdAt": 1795691664734,
       "updatedAt": 1796316660581
+    },
+    {
+      "id": "blk_4cad182348144e6c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 20,
+      "content": "",
+      "imageId": "img_6d7150ca1f764512",
+      "imageCaption": "",
+      "imageWidth": 2048,
+      "imageHeight": 2048,
+      "isMarked": false,
+      "createdAt": 1796027394909,
+      "updatedAt": 1796027394909
     },
     {
       "id": "blk_4e17709807ef4919",
@@ -805,6 +1171,18 @@
       "isMarked": false,
       "createdAt": 1795691664753,
       "updatedAt": 1796316660581
+    },
+    {
+      "id": "blk_522d3fccfdc041a5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 19,
+      "content": "Frigid temps, miserable Washoe Zephyr winds, and heavy snow squalls along and behind the front across Northern Nevada and the Great Basin in my blue oval circle shaped thingies.<br><br>Thunderstorms and blowing Mojave Desert dust out ahead of it down in Southern Nevada within my red oval circle shape thingy.<br><br>The Silver State has not seen a cold front this wild in quite some time!<br><br>Boop.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394908,
+      "updatedAt": 1796027394908
     },
     {
       "id": "blk_53e0ea7e5fe140a2",
@@ -891,6 +1269,33 @@
       "updatedAt": 1796108149190
     },
     {
+      "id": "blk_5b3ae9cab98f4e39",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 4,
+      "content": "",
+      "imageId": "img_0b4f4982c6c24394",
+      "imageCaption": "",
+      "imageWidth": 2752,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796027394893,
+      "updatedAt": 1796027394893
+    },
+    {
+      "id": "blk_5dcec50c3b604d5e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 23,
+      "content": "Last minute trip to my favorite place in the Silver State, watching the snow fall over the Nevada side of Lake Tahoe where the crystal blue water never freezes over",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394912,
+      "updatedAt": 1796027394912
+    },
+    {
       "id": "blk_5dfd114db5df40a6",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -948,6 +1353,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_65764c085be94c3e",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 7,
+      "content": "🌴 REMEMBER WHEN — A DAY AT THE BATTERY 🌴<br><br>Taking a look back at classic South Carolina days spent around The Battery and White Point Garden in downtown Charleston.<br><br>Between the historic cannons, shaded live oaks, vintage cars and breezy walks along the harbor seawall, this iconic spot holds generations of Lowcountry memories.<br><br>How many of you grew up climbing on those old cannons or spending Sunday afternoons by the water with family?<br><br>Drop your favorite Charleston memories in the comments!<br><br>#SouthCarolina #CharlestonSC #OldCharleston #TheBattery #WhitePointGarden #LowcountryHistory",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464695,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_657e24b1974546fd",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -1000,6 +1417,18 @@
       "isMarked": false,
       "createdAt": 1796108149199,
       "updatedAt": 1796108149199
+    },
+    {
+      "id": "blk_67c853058d9040b8",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 11,
+      "content": "The longest two miles of your life are spent watching a semi going 52 mph try to pass another semi going 50 mph across the Nevada desert.<br><br>And naturally, it happens when you are already running late.<br><br>You are heading west on I-80 toward Reno, thinking you might still make it on time. Then one rig pulls into the left lane near Golconda Summit, and suddenly you are watching the slowest drag race in Silver State history.<br><br>You keep waiting for the truck on the left to pull ahead, only for a Great Basin uphill grade to erase all that progress while your arrival time ticks up faster than either rig.<br><br>When the truck finally clears the pass and moves back over, the collective relief unites every Nevadan on the highway, right until you spot orange NDOT cones and another pair of semis two miles ahead.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394900,
+      "updatedAt": 1796027394900
     },
     {
       "id": "blk_689c8e7d5e7543bc",
@@ -1140,6 +1569,18 @@
       "updatedAt": 1796108149224
     },
     {
+      "id": "blk_7af6a78dfba04e23",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 9,
+      "content": "For generations of Northern Nevada families, a trip to Elko, Winnemucca, or Gardnerville for a family-style Basque dinner has been a cherished tradition.<br><br>If you grew up in the Silver State, you know that sitting down at a long communal table in a historic Basque boardinghouse is about way more than just dinner. You walk in for a Picon Punch and smoky Basque chorizo, and suddenly the table is overflowing with soup, slow-cooked beans, crusty sheepherder bread, garlic-rubbed lamb, and enough food to feed the entire valley.<br><br>Then there is that unmistakable aroma of sizzling garlic and roasted lamb that makes you hungry before you even step inside the Star Hotel or J.T. Basque.<br><br>For families across Reno, Carson Valley, and the Great Basin, these meals bring back memories of holiday gatherings, Sunday afternoons, and tables where nobody is ever allowed to leave hungry.<br><br>Basque heritage remains a proud pillar of Nevada identity, and you do not have to be Basque to love a cold Picon Punch or a plate of homemade chorizo. For Nevadans who have moved away, a taste of classic Silver State Basque cooking is all it takes to bring home right back to the table.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394898,
+      "updatedAt": 1796027394898
+    },
+    {
       "id": "blk_7b8a1e598d754643",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -1162,6 +1603,45 @@
       "isMarked": false,
       "createdAt": 1796207362091,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_7c3f16e9ace04277",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 1,
+      "content": "no caption",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394890,
+      "updatedAt": 1796027394890
+    },
+    {
+      "id": "blk_7eeac86db6ea4639",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 23,
+      "content": "📍 SOUTH CAROLINA, LET'S PUT YOUR SC PRIDE TO THE TEST! 👀<br><br>Can you recognize this Palmetto State spot from a single photo? 🔎<br><br>👇 WHERE AM I? Drop your guess before the locals beat you to it! 🏆<br><br>#SouthCarolina #GuessTheLocation #WhereAmI #ExploreSC #DiscoverSouthCarolina",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464711,
+      "updatedAt": 1796317063560
+    },
+    {
+      "id": "blk_7f5589e4437d432b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 10,
+      "content": "",
+      "imageId": "img_827cc67085e540bb",
+      "imageCaption": "",
+      "imageWidth": 1856,
+      "imageHeight": 2300,
+      "isMarked": false,
+      "createdAt": 1796039464698,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_81733b86ace14ba0",
@@ -1230,6 +1710,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_8675f4ef19464558",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 1,
+      "content": "WOW! The massive Thanksgiving storm system stretches over 2,000 miles wide from the Midwest straight across South Carolina and out into the Atlantic, bringing heavy rain, gusty winds and high-tide coastal flooding from Hilton Head to Myrtle Beach. Definitely one of the biggest holiday systems we have ever seen across the Palmetto State! 🌀🤯",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464689,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_89c6dbec4a194244",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -1243,6 +1735,21 @@
       "isMarked": false,
       "createdAt": 1796108149198,
       "updatedAt": 1796108149198
+    },
+    {
+      "id": "blk_89d5718fb78142cd",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 2,
+      "content": "",
+      "imageId": "img_1318faebfd0c4875",
+      "imageCaption": "",
+      "imageWidth": 2574,
+      "imageHeight": 1664,
+      "isMarked": false,
+      "createdAt": 1796027394891,
+      "updatedAt": 1796027394891
     },
     {
       "id": "blk_8a6824fc47f64cfb",
@@ -1332,6 +1839,18 @@
       "updatedAt": 1796047181726
     },
     {
+      "id": "blk_93d97e74c1294b8d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 15,
+      "content": "We received 6 inches of fresh Sierra powder last night, and we are partying for more! Thanks for breaking in the Timbers Bar at our Silver State Pray For Snow bash before we open this Thursday, December 3! It is always great to catch up with the locals who make Mt Rose Ski Tahoe feel like home in Nevada.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394904,
+      "updatedAt": 1796027394904
+    },
+    {
       "id": "blk_948b960830634331",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -1371,6 +1890,18 @@
       "updatedAt": 1796047181742
     },
     {
+      "id": "blk_95f05c7debdb4ee3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 21,
+      "content": "Brave bystanders in Sparks Nevada rushed in to rescue a trapped woman from a burning car after it crashed off the Interstate 80 overpass near McCarran Boulevard and Victorian Avenue showing the fearless community spirit of the Silver State",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394910,
+      "updatedAt": 1796027394910
+    },
+    {
       "id": "blk_96c7a91724d443f2",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -1381,6 +1912,18 @@
       "isMarked": false,
       "createdAt": 1796108149189,
       "updatedAt": 1796108149189
+    },
+    {
+      "id": "blk_980d0064a27840df",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 17,
+      "content": "Hwy 395, Reno, Nevada 🇺🇲",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394906,
+      "updatedAt": 1796027394906
     },
     {
       "id": "blk_9ba721896a2b456b",
@@ -1494,6 +2037,21 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_a61c789dcff442e0",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 6,
+      "content": "",
+      "imageId": "img_c68e6d4143b24f0d",
+      "imageCaption": "",
+      "imageWidth": 1536,
+      "imageHeight": 2728,
+      "isMarked": false,
+      "createdAt": 1796027394895,
+      "updatedAt": 1796027394895
+    },
+    {
       "id": "blk_a63e6e60692042cf",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_793ad4297d244757",
@@ -1528,6 +2086,18 @@
       "isMarked": false,
       "createdAt": 1795691664735,
       "updatedAt": 1796316660581
+    },
+    {
+      "id": "blk_a98e88da58c14785",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 11,
+      "content": "It was a snowy Friday in the South Carolina mountains! This was the view at Stumphouse Tunnel in Walhalla",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464699,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_a99f3891f7174411",
@@ -1572,6 +2142,18 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_b24cebc43ab14e2b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 5,
+      "content": "Long before food courts and fast-food chains dominated the shopping experience, Woolworth's lunch counters on Main Street in Columbia and King Street in Charleston were a familiar part of everyday life in South Carolina. Shoppers could pull up a chrome stool and enjoy a grilled cheese, a pimento cheese sandwich, a slice of pie or a chocolate milkshake without spending much money.<br><br>For generations of South Carolinians, it was more than just a place to eat. It was a gathering place, a Saturday shopping tradition and a small comfort in the middle of a busy day.",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464693,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_b85c907775f3449f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -1597,6 +2179,21 @@
       "isMarked": false,
       "createdAt": 1796206438476,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_bc0d1166c82948b8",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 12,
+      "content": "",
+      "imageId": "img_46cfb534e63744c2",
+      "imageCaption": "",
+      "imageWidth": 1536,
+      "imageHeight": 2728,
+      "isMarked": false,
+      "createdAt": 1796039464700,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_bc27fa4e08c043aa",
@@ -1671,6 +2268,18 @@
       "updatedAt": 1796293035760
     },
     {
+      "id": "blk_bfea0d701f6f472b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 3,
+      "content": "Stepping back into 1908 in Rawhide Nevada, when a high desert gold and silver rush turned a remote Mineral County camp southeast of Fallon into a roaring Silver State boomtown of 7,000 people with thirty-seven saloons before a devastating September fire swept through its wooden streets and sealed its legend as a classic Nevada ghost town",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394892,
+      "updatedAt": 1796027394892
+    },
+    {
       "id": "blk_c176498e8916412a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -1717,6 +2326,18 @@
       "isMarked": false,
       "createdAt": 1796047181729,
       "updatedAt": 1796047181729
+    },
+    {
+      "id": "blk_cacb6515b88b417c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 15,
+      "content": "Blenheim Ginger Ale wasn't just a soda in South Carolina. It was a regional legend, the kind of thing you'd find in roadside stands, country stores and small-town grocery stores.<br><br>First bottled by the Blenheim Bottling Company in Blenheim in 1903, that fiery Jamaican ginger soda with the iconic pink cap became part of growing up in the Palmetto State. It tasted like summer trips to the beach, weekend barbecue, family cookouts and a time when a couple of dollars at the local store could make your entire day. It's amazing how something as simple as a bottle of soda can make you miss an entire era of your life.<br><br>Who else misses seeing ice-cold bottles of Blenheim in every corner store?",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464703,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_cb1feb2d40664dd3",
@@ -1792,6 +2413,51 @@
       "isMarked": false,
       "createdAt": 1796047181735,
       "updatedAt": 1796047181735
+    },
+    {
+      "id": "blk_d014749424e341c3",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 18,
+      "content": "",
+      "imageId": "img_b3b4260df2f34794",
+      "imageCaption": "",
+      "imageWidth": 1920,
+      "imageHeight": 2240,
+      "isMarked": false,
+      "createdAt": 1796027394907,
+      "updatedAt": 1796027394907
+    },
+    {
+      "id": "blk_d078194789dd481b",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 0,
+      "content": "",
+      "imageId": "img_6a680578e1b84d84",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1796027394889,
+      "updatedAt": 1796027394889
+    },
+    {
+      "id": "blk_d227aeb825cd4bab",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 4,
+      "content": "",
+      "imageId": "img_66dbe9bed0624429",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1796039464692,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_d3ea11f7611d43ca",
@@ -1932,6 +2598,21 @@
       "updatedAt": 1796108149220
     },
     {
+      "id": "blk_e1c6d87d755d4649",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 10,
+      "content": "",
+      "imageId": "img_a732939611df4774",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      "imageHeight": 2304,
+      "isMarked": false,
+      "createdAt": 1796027394899,
+      "updatedAt": 1796027394899
+    },
+    {
       "id": "blk_e3ed8d2dc23b4523",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_30c145f2b8f04b82",
@@ -1942,6 +2623,33 @@
       "isMarked": false,
       "createdAt": 1796206980462,
       "updatedAt": 1796293035760
+    },
+    {
+      "id": "blk_e56c199e8d694409",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 18,
+      "content": "",
+      "imageId": "img_f5ad2e6988f34fe6",
+      "imageCaption": "",
+      "imageWidth": 2816,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796039464706,
+      "updatedAt": 1796317063560
+    },
+    {
+      "id": "blk_e5ea759af7164dfa",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "text",
+      "order": 13,
+      "content": "WOW! Check out Caesars Head State Park in Upstate South Carolina on Friday. Frosted trees overlooking the colorful Blue Ridge valley below! Two seasons in one picture!",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796039464701,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_e6087411632a40c2",
@@ -2070,6 +2778,33 @@
       "updatedAt": 1796047181733
     },
     {
+      "id": "blk_f346dec930e54538",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "text",
+      "order": 7,
+      "content": "Frosty sunrise over Lovelock in Pershing County Nevada as the Golden Gate Auto Truck Plaza sign glows along Interstate 80 across the snow-dusted Great Basin valley",
+      "align": "left",
+      "isMarked": false,
+      "createdAt": 1796027394896,
+      "updatedAt": 1796027394896
+    },
+    {
+      "id": "blk_f4be42e773a6425c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_003d36c84b1f4671",
+      "type": "image",
+      "order": 14,
+      "content": "",
+      "imageId": "img_7b574c75e92246f6",
+      "imageCaption": "",
+      "imageWidth": 2420,
+      "imageHeight": 1728,
+      "isMarked": false,
+      "createdAt": 1796027394903,
+      "updatedAt": 1796027394903
+    },
+    {
       "id": "blk_f5c1daca71ff488b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_e3d327991c124bb4",
@@ -2097,6 +2832,21 @@
       "updatedAt": 1796316660581
     },
     {
+      "id": "blk_f79a09febaf644c6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 0,
+      "content": "",
+      "imageId": "img_0049fafc41d04414",
+      "imageCaption": "",
+      "imageWidth": 1920,
+      "imageHeight": 2184,
+      "isMarked": false,
+      "createdAt": 1796039464688,
+      "updatedAt": 1796317063560
+    },
+    {
       "id": "blk_f7f053329b254432",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "noteId": "note_1e3cfa263d4a4a9b",
@@ -2110,6 +2860,21 @@
       "isMarked": false,
       "createdAt": 1796108149184,
       "updatedAt": 1796108149184
+    },
+    {
+      "id": "blk_f8b6574157e1461f",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 8,
+      "content": "",
+      "imageId": "img_26da5d0fc4bc40b4",
+      "imageCaption": "",
+      "imageWidth": 1792,
+      "imageHeight": 2400,
+      "isMarked": false,
+      "createdAt": 1796039464696,
+      "updatedAt": 1796317063560
     },
     {
       "id": "blk_faa4b92779c446f8",
@@ -2137,6 +2902,21 @@
       "isMarked": false,
       "createdAt": 1796108149216,
       "updatedAt": 1796108149216
+    },
+    {
+      "id": "blk_ff491965f36c4b1c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "noteId": "note_07cbd9a3b48f4faa",
+      "type": "image",
+      "order": 16,
+      "content": "",
+      "imageId": "img_974ef7858e684718",
+      "imageCaption": "",
+      "imageWidth": 2816,
+      "imageHeight": 1536,
+      "isMarked": false,
+      "createdAt": 1796039464704,
+      "updatedAt": 1796317063560
     }
   ],
   "folders": [
@@ -2187,6 +2967,27 @@
   ],
   "images": [
     {
+      "id": "img_0049fafc41d04414",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039516795_40ec11cc.png",
+      "title": "img_1796039516795_40ec11cc",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1920,
+      "height": 2184,
+      "sizeBytes": 4134167,
+      "storagePath": "github:media/img_0049fafc41d04414.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464688,
+      "updatedAt": 1796039464688,
+      "deletedAt": null
+    },
+    {
       "id": "img_009e72da72af4c46",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161681.jpg",
@@ -2228,6 +3029,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_06bb6444ea624dc5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027791082_674fe540.png",
+      "title": "img_1796027791082_674fe540",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1536,
+      "height": 2728,
+      "sizeBytes": 4335177,
+      "storagePath": "github:media/img_06bb6444ea624dc5.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394911,
+      "updatedAt": 1796027394911,
+      "deletedAt": null
+    },
+    {
       "id": "img_06bccaeeb6454a83",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161521.webp",
@@ -2266,6 +3088,48 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664815,
       "updatedAt": 1795691664815,
+      "deletedAt": null
+    },
+    {
+      "id": "img_0b43c9b07c984c8d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039905881_8f867078.png",
+      "title": "img_1796039905881_8f867078",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 6801050,
+      "storagePath": "github:media/img_0b43c9b07c984c8d.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464708,
+      "updatedAt": 1796039464708,
+      "deletedAt": null
+    },
+    {
+      "id": "img_0b4f4982c6c24394",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027530693_f75ff051.png",
+      "title": "img_1796027530693_f75ff051",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2752,
+      "height": 1536,
+      "sizeBytes": 3953038,
+      "storagePath": "github:media/img_0b4f4982c6c24394.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394893,
+      "updatedAt": 1796027394893,
       "deletedAt": null
     },
     {
@@ -2329,6 +3193,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664772,
       "updatedAt": 1795691664772,
+      "deletedAt": null
+    },
+    {
+      "id": "img_0d6ab1f22eba43d6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039682964_9317f9ae.png",
+      "title": "img_1796039682964_9317f9ae",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 8653231,
+      "storagePath": "github:media/img_0d6ab1f22eba43d6.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464702,
+      "updatedAt": 1796039464702,
       "deletedAt": null
     },
     {
@@ -2414,6 +3299,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_1318faebfd0c4875",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027509242_3073eb1c.png",
+      "title": "img_1796027509242_3073eb1c",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2574,
+      "height": 1664,
+      "sizeBytes": 5924568,
+      "storagePath": "github:media/img_1318faebfd0c4875.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394891,
+      "updatedAt": 1796027394891,
+      "deletedAt": null
+    },
+    {
       "id": "img_13fd8702e0104517",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795692001577_fb868969.png",
@@ -2476,6 +3382,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_15f3360e513b468d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027665973_5fb37002.png",
+      "title": "img_1796027665973_5fb37002",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2390,
+      "sizeBytes": 5671425,
+      "storagePath": "github:media/img_15f3360e513b468d.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394901,
+      "updatedAt": 1796027394901,
+      "deletedAt": null
+    },
+    {
       "id": "img_166e64e256b54516",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795692069876_4658bf51.png",
@@ -2494,6 +3421,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664746,
       "updatedAt": 1795691664746,
+      "deletedAt": null
+    },
+    {
+      "id": "img_18a31950287e42b0",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796028018254_2fa84cf1.png",
+      "title": "img_1796028018254_2fa84cf1",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2752,
+      "height": 1536,
+      "sizeBytes": 5495089,
+      "storagePath": "github:media/img_18a31950287e42b0.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394917,
+      "updatedAt": 1796027394917,
       "deletedAt": null
     },
     {
@@ -2619,6 +3567,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_26da5d0fc4bc40b4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039594440_1a55b45b.png",
+      "title": "img_1796039594440_1a55b45b",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 5898774,
+      "storagePath": "github:media/img_26da5d0fc4bc40b4.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464696,
+      "updatedAt": 1796039464696,
+      "deletedAt": null
+    },
+    {
       "id": "img_2d040c100fb3423e",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161680.jpg",
@@ -2740,6 +3709,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_399005cc476c49f4",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039577714_608b1f4b.png",
+      "title": "img_1796039577714_608b1f4b",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2400,
+      "height": 1792,
+      "sizeBytes": 3871337,
+      "storagePath": "github:media/img_399005cc476c49f4.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464694,
+      "updatedAt": 1796039464694,
+      "deletedAt": null
+    },
+    {
       "id": "img_3b0f00e617084e8e",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795692178782_aae939c5.png",
@@ -2824,6 +3814,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_41ac7922e16044e5",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027708977_f13b10c8.png",
+      "title": "img_1796027708977_f13b10c8",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2392,
+      "sizeBytes": 2708363,
+      "storagePath": "github:media/img_41ac7922e16044e5.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394905,
+      "updatedAt": 1796027394905,
+      "deletedAt": null
+    },
+    {
       "id": "img_443789bfa7b74975",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795691950109_a3c8e554.png",
@@ -2863,6 +3874,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664750,
       "updatedAt": 1795691664750,
+      "deletedAt": null
+    },
+    {
+      "id": "img_46cfb534e63744c2",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039653905_583ba08e.png",
+      "title": "img_1796039653905_583ba08e",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1536,
+      "height": 2728,
+      "sizeBytes": 6347710,
+      "storagePath": "github:media/img_46cfb534e63744c2.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464700,
+      "updatedAt": 1796039464700,
       "deletedAt": null
     },
     {
@@ -2942,7 +3974,7 @@
       "height": 1536,
       "sizeBytes": 3138299,
       "storagePath": "github:media/img_50a3cfcd5e2941b9.png",
-      "uploadStatus": "local-only",
+      "uploadStatus": "uploaded",
       "createdAt": 1796108149188,
       "updatedAt": 1796108149188,
       "deletedAt": null
@@ -3031,6 +4063,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_66dbe9bed0624429",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039554306_19b40219.png",
+      "title": "img_1796039554306_19b40219",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1792,
+      "height": 2400,
+      "sizeBytes": 6269785,
+      "storagePath": "github:media/img_66dbe9bed0624429.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464692,
+      "updatedAt": 1796039464692,
+      "deletedAt": null
+    },
+    {
       "id": "img_67b3ad44b5fd49c7",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795691980186_fc5f2c86.png",
@@ -3093,6 +4146,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_6a680578e1b84d84",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027494713_d332fdcb.png",
+      "title": "img_1796027494713_d332fdcb",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1844,
+      "height": 2304,
+      "sizeBytes": 4807840,
+      "storagePath": "github:media/img_6a680578e1b84d84.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394889,
+      "updatedAt": 1796027394889,
+      "deletedAt": null
+    },
+    {
       "id": "img_6a9ebeb97ff34a5a",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161686.jpg",
@@ -3110,6 +4184,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207432999,
       "updatedAt": 1796207432999,
+      "deletedAt": null
+    },
+    {
+      "id": "img_6d7150ca1f764512",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027765259_3a310950.png",
+      "title": "img_1796027765259_3a310950",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "sizeBytes": 4671976,
+      "storagePath": "github:media/img_6d7150ca1f764512.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394909,
+      "updatedAt": 1796027394909,
       "deletedAt": null
     },
     {
@@ -3189,6 +4284,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207394164,
       "updatedAt": 1796207394164,
+      "deletedAt": null
+    },
+    {
+      "id": "img_72f426a0dfc64214",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039539559_9334bf96.png",
+      "title": "img_1796039539559_9334bf96",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2016,
+      "height": 2086,
+      "sizeBytes": 4609820,
+      "storagePath": "github:media/img_72f426a0dfc64214.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464690,
+      "updatedAt": 1796039464690,
       "deletedAt": null
     },
     {
@@ -3294,6 +4410,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_7b574c75e92246f6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027680136_4e0e5215.png",
+      "title": "img_1796027680136_4e0e5215",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2420,
+      "height": 1728,
+      "sizeBytes": 6596349,
+      "storagePath": "github:media/img_7b574c75e92246f6.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394903,
+      "updatedAt": 1796027394903,
+      "deletedAt": null
+    },
+    {
       "id": "img_7eb7acd4a6e341c7",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161684.jpg",
@@ -3353,6 +4490,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664795,
       "updatedAt": 1795691664795,
+      "deletedAt": null
+    },
+    {
+      "id": "img_827cc67085e540bb",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039637236_c32cfd15.png",
+      "title": "img_1796039637236_c32cfd15",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1856,
+      "height": 2300,
+      "sizeBytes": 5110726,
+      "storagePath": "github:media/img_827cc67085e540bb.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464698,
+      "updatedAt": 1796039464698,
       "deletedAt": null
     },
     {
@@ -3437,6 +4595,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1795691664789,
       "updatedAt": 1795691664789,
+      "deletedAt": null
+    },
+    {
+      "id": "img_868c759dfc0f4225",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039917258_dbcfceae.png",
+      "title": "img_1796039917258_dbcfceae",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2816,
+      "height": 1536,
+      "sizeBytes": 6467734,
+      "storagePath": "github:media/img_868c759dfc0f4225.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464710,
+      "updatedAt": 1796039464710,
       "deletedAt": null
     },
     {
@@ -3581,6 +4760,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1796108149220,
       "updatedAt": 1796108149220,
+      "deletedAt": null
+    },
+    {
+      "id": "img_974ef7858e684718",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039855285_9385cc97.png",
+      "title": "img_1796039855285_9385cc97",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2816,
+      "height": 1536,
+      "sizeBytes": 3198202,
+      "storagePath": "github:media/img_974ef7858e684718.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464704,
+      "updatedAt": 1796039464704,
       "deletedAt": null
     },
     {
@@ -3769,6 +4969,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_a732939611df4774",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027652453_473432e2.png",
+      "title": "img_1796027652453_473432e2",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1844,
+      "height": 2304,
+      "sizeBytes": 2486288,
+      "storagePath": "github:media/img_a732939611df4774.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394899,
+      "updatedAt": 1796027394899,
+      "deletedAt": null
+    },
+    {
       "id": "img_aab84953639c4cc7",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1796108448647_a6adfe11.png",
@@ -3873,6 +5094,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_b3b4260df2f34794",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027736134_38e785c4.png",
+      "title": "img_1796027736134_38e785c4",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1920,
+      "height": 2240,
+      "sizeBytes": 2543805,
+      "storagePath": "github:media/img_b3b4260df2f34794.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394907,
+      "updatedAt": 1796027394907,
+      "deletedAt": null
+    },
+    {
       "id": "img_b5edd33cf89f414b",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "1000161690.jpg",
@@ -3890,6 +5132,27 @@
       "exifSummary": "Software: Picasa",
       "createdAt": 1796207598577,
       "updatedAt": 1796207598577,
+      "deletedAt": null
+    },
+    {
+      "id": "img_bb54cee96bb64d54",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027964766_b4ea598f.png",
+      "title": "img_1796027964766_b4ea598f",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2752,
+      "height": 1536,
+      "sizeBytes": 6617200,
+      "storagePath": "github:media/img_bb54cee96bb64d54.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394913,
+      "updatedAt": 1796027394913,
       "deletedAt": null
     },
     {
@@ -3931,6 +5194,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1796108149210,
       "updatedAt": 1796108149210,
+      "deletedAt": null
+    },
+    {
+      "id": "img_c68e6d4143b24f0d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027564923_f9a35756.png",
+      "title": "img_1796027564923_f9a35756",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1536,
+      "height": 2728,
+      "sizeBytes": 3131934,
+      "storagePath": "github:media/img_c68e6d4143b24f0d.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394895,
+      "updatedAt": 1796027394895,
       "deletedAt": null
     },
     {
@@ -3994,6 +5278,27 @@
       "uploadStatus": "local-only",
       "createdAt": 1796108149224,
       "updatedAt": 1796108149224,
+      "deletedAt": null
+    },
+    {
+      "id": "img_d3589f74c8d64c1c",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027596210_d0342d2d.png",
+      "title": "img_1796027596210_d0342d2d",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 1844,
+      "height": 2304,
+      "sizeBytes": 7276008,
+      "storagePath": "github:media/img_d3589f74c8d64c1c.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394897,
+      "updatedAt": 1796027394897,
       "deletedAt": null
     },
     {
@@ -4227,6 +5532,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_eb1fc8f3d7b0486d",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796027987230_94fd6a0e.png",
+      "title": "img_1796027987230_94fd6a0e",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2752,
+      "height": 1536,
+      "sizeBytes": 7683904,
+      "storagePath": "github:media/img_eb1fc8f3d7b0486d.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796027394915,
+      "updatedAt": 1796027394915,
+      "deletedAt": null
+    },
+    {
       "id": "img_ef0ad69d8c6f49d3",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1796108198563_84e8f8cd.png",
@@ -4350,6 +5676,27 @@
       "deletedAt": null
     },
     {
+      "id": "img_f5ad2e6988f34fe6",
+      "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
+      "filename": "img_1796039883062_19c68840.png",
+      "title": "img_1796039883062_19c68840",
+      "description": "",
+      "category": "Imported",
+      "tags": [
+        "hr-note-import"
+      ],
+      "mimeType": "image/png",
+      "format": "png",
+      "width": 2816,
+      "height": 1536,
+      "sizeBytes": 2863558,
+      "storagePath": "github:media/img_f5ad2e6988f34fe6.png",
+      "uploadStatus": "local-only",
+      "createdAt": 1796039464706,
+      "updatedAt": 1796039464706,
+      "deletedAt": null
+    },
+    {
       "id": "img_f7b26999c6f8435f",
       "userId": "5v0IQn6w60Ss9yKUw6L0bTNqwek2",
       "filename": "img_1795694541053_219e49ec.png",
@@ -4462,6 +5809,11 @@
     "updatedAt": 1796301337151
   },
   "mediaIndex": {
+    "img_0049fafc41d04414": {
+      "path": "media/img_0049fafc41d04414.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4134167
+    },
     "img_009e72da72af4c46": {
       "path": "media/img_009e72da72af4c46.jpg",
       "mimeType": "image/jpeg",
@@ -4472,6 +5824,11 @@
       "mimeType": "image/png",
       "sizeBytes": 4492306
     },
+    "img_06bb6444ea624dc5": {
+      "path": "media/img_06bb6444ea624dc5.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4335177
+    },
     "img_06bccaeeb6454a83": {
       "path": "media/img_06bccaeeb6454a83.webp",
       "mimeType": "image/webp",
@@ -4481,6 +5838,16 @@
       "path": "media/img_0a247edbe4ac4145.png",
       "mimeType": "image/png",
       "sizeBytes": 7232282
+    },
+    "img_0b43c9b07c984c8d": {
+      "path": "media/img_0b43c9b07c984c8d.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6801050
+    },
+    "img_0b4f4982c6c24394": {
+      "path": "media/img_0b4f4982c6c24394.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3953038
     },
     "img_0b9b4d7e4a144201": {
       "path": "media/img_0b9b4d7e4a144201.png",
@@ -4496,6 +5863,11 @@
       "path": "media/img_0cd568f30a9b4c14.png",
       "mimeType": "image/png",
       "sizeBytes": 4869137
+    },
+    "img_0d6ab1f22eba43d6": {
+      "path": "media/img_0d6ab1f22eba43d6.png",
+      "mimeType": "image/png",
+      "sizeBytes": 8653231
     },
     "img_0f38eb68be1042b5": {
       "path": "media/img_0f38eb68be1042b5.png",
@@ -4517,6 +5889,11 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 1159481
     },
+    "img_1318faebfd0c4875": {
+      "path": "media/img_1318faebfd0c4875.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5924568
+    },
     "img_13fd8702e0104517": {
       "path": "media/img_13fd8702e0104517.png",
       "mimeType": "image/png",
@@ -4532,10 +5909,20 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 712803
     },
+    "img_15f3360e513b468d": {
+      "path": "media/img_15f3360e513b468d.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5671425
+    },
     "img_166e64e256b54516": {
       "path": "media/img_166e64e256b54516.png",
       "mimeType": "image/png",
       "sizeBytes": 5876490
+    },
+    "img_18a31950287e42b0": {
+      "path": "media/img_18a31950287e42b0.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5495089
     },
     "img_18ec70d40aad4549": {
       "path": "media/img_18ec70d40aad4549.png",
@@ -4567,6 +5954,11 @@
       "mimeType": "image/jpeg",
       "sizeBytes": 873879
     },
+    "img_26da5d0fc4bc40b4": {
+      "path": "media/img_26da5d0fc4bc40b4.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5898774
+    },
     "img_2d040c100fb3423e": {
       "path": "media/img_2d040c100fb3423e.jpg",
       "mimeType": "image/jpeg",
@@ -4597,6 +5989,11 @@
       "mimeType": "image/webp",
       "sizeBytes": 541836
     },
+    "img_399005cc476c49f4": {
+      "path": "media/img_399005cc476c49f4.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3871337
+    },
     "img_3b0f00e617084e8e": {
       "path": "media/img_3b0f00e617084e8e.png",
       "mimeType": "image/png",
@@ -4617,6 +6014,11 @@
       "mimeType": "image/png",
       "sizeBytes": 6471100
     },
+    "img_41ac7922e16044e5": {
+      "path": "media/img_41ac7922e16044e5.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2708363
+    },
     "img_443789bfa7b74975": {
       "path": "media/img_443789bfa7b74975.png",
       "mimeType": "image/png",
@@ -4626,6 +6028,11 @@
       "path": "media/img_44a3ffc2ed8d4c89.png",
       "mimeType": "image/png",
       "sizeBytes": 4215436
+    },
+    "img_46cfb534e63744c2": {
+      "path": "media/img_46cfb534e63744c2.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6347710
     },
     "img_4939dab9885e4e6a": {
       "path": "media/img_4939dab9885e4e6a.png",
@@ -4667,6 +6074,11 @@
       "mimeType": "image/png",
       "sizeBytes": 5380964
     },
+    "img_66dbe9bed0624429": {
+      "path": "media/img_66dbe9bed0624429.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6269785
+    },
     "img_67b3ad44b5fd49c7": {
       "path": "media/img_67b3ad44b5fd49c7.png",
       "mimeType": "image/png",
@@ -4682,10 +6094,20 @@
       "mimeType": "image/png",
       "sizeBytes": 2540768
     },
+    "img_6a680578e1b84d84": {
+      "path": "media/img_6a680578e1b84d84.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4807840
+    },
     "img_6a9ebeb97ff34a5a": {
       "path": "media/img_6a9ebeb97ff34a5a.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 653805
+    },
+    "img_6d7150ca1f764512": {
+      "path": "media/img_6d7150ca1f764512.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4671976
     },
     "img_6ee4b3cedae3499d": {
       "path": "media/img_6ee4b3cedae3499d.png",
@@ -4706,6 +6128,11 @@
       "path": "media/img_721a3e836a2c4a04.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 1037088
+    },
+    "img_72f426a0dfc64214": {
+      "path": "media/img_72f426a0dfc64214.png",
+      "mimeType": "image/png",
+      "sizeBytes": 4609820
     },
     "img_738375edcdcd46e3": {
       "path": "media/img_738375edcdcd46e3.jpg",
@@ -4732,6 +6159,11 @@
       "mimeType": "image/png",
       "sizeBytes": 1900251
     },
+    "img_7b574c75e92246f6": {
+      "path": "media/img_7b574c75e92246f6.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6596349
+    },
     "img_7eb7acd4a6e341c7": {
       "path": "media/img_7eb7acd4a6e341c7.jpg",
       "mimeType": "image/jpeg",
@@ -4746,6 +6178,11 @@
       "path": "media/img_8051ddf05b9a4280.png",
       "mimeType": "image/png",
       "sizeBytes": 5655280
+    },
+    "img_827cc67085e540bb": {
+      "path": "media/img_827cc67085e540bb.png",
+      "mimeType": "image/png",
+      "sizeBytes": 5110726
     },
     "img_8280049c8a654e44": {
       "path": "media/img_8280049c8a654e44.png",
@@ -4766,6 +6203,11 @@
       "path": "media/img_8517f39088e24524.png",
       "mimeType": "image/png",
       "sizeBytes": 4643271
+    },
+    "img_868c759dfc0f4225": {
+      "path": "media/img_868c759dfc0f4225.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6467734
     },
     "img_89e9d700132c4723": {
       "path": "media/img_89e9d700132c4723.jpg",
@@ -4801,6 +6243,11 @@
       "path": "media/img_9710f31d89f445fe.png",
       "mimeType": "image/png",
       "sizeBytes": 4562273
+    },
+    "img_974ef7858e684718": {
+      "path": "media/img_974ef7858e684718.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3198202
     },
     "img_9773b65e00054eb9": {
       "path": "media/img_9773b65e00054eb9.png",
@@ -4847,6 +6294,11 @@
       "mimeType": "image/png",
       "sizeBytes": 4492306
     },
+    "img_a732939611df4774": {
+      "path": "media/img_a732939611df4774.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2486288
+    },
     "img_aab84953639c4cc7": {
       "path": "media/img_aab84953639c4cc7.png",
       "mimeType": "image/png",
@@ -4872,10 +6324,20 @@
       "mimeType": "image/png",
       "sizeBytes": 4894024
     },
+    "img_b3b4260df2f34794": {
+      "path": "media/img_b3b4260df2f34794.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2543805
+    },
     "img_b5edd33cf89f414b": {
       "path": "media/img_b5edd33cf89f414b.jpg",
       "mimeType": "image/jpeg",
       "sizeBytes": 553074
+    },
+    "img_bb54cee96bb64d54": {
+      "path": "media/img_bb54cee96bb64d54.png",
+      "mimeType": "image/png",
+      "sizeBytes": 6617200
     },
     "img_be64b17f9329485a": {
       "path": "media/img_be64b17f9329485a.jpg",
@@ -4886,6 +6348,11 @@
       "path": "media/img_c0bb5d2e431b4d86.png",
       "mimeType": "image/png",
       "sizeBytes": 4964443
+    },
+    "img_c68e6d4143b24f0d": {
+      "path": "media/img_c68e6d4143b24f0d.png",
+      "mimeType": "image/png",
+      "sizeBytes": 3131934
     },
     "img_c6aab820cc424869": {
       "path": "media/img_c6aab820cc424869.png",
@@ -4901,6 +6368,11 @@
       "path": "media/img_d1e357feb7704380.png",
       "mimeType": "image/png",
       "sizeBytes": 5915705
+    },
+    "img_d3589f74c8d64c1c": {
+      "path": "media/img_d3589f74c8d64c1c.png",
+      "mimeType": "image/png",
+      "sizeBytes": 7276008
     },
     "img_d54b50af4daa4563": {
       "path": "media/img_d54b50af4daa4563.png",
@@ -4957,6 +6429,11 @@
       "mimeType": "image/png",
       "sizeBytes": 4070608
     },
+    "img_eb1fc8f3d7b0486d": {
+      "path": "media/img_eb1fc8f3d7b0486d.png",
+      "mimeType": "image/png",
+      "sizeBytes": 7683904
+    },
     "img_ef0ad69d8c6f49d3": {
       "path": "media/img_ef0ad69d8c6f49d3.png",
       "mimeType": "image/png",
@@ -4986,6 +6463,11 @@
       "path": "media/img_f3e82610a0fd4249.png",
       "mimeType": "image/png",
       "sizeBytes": 5885943
+    },
+    "img_f5ad2e6988f34fe6": {
+      "path": "media/img_f5ad2e6988f34fe6.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2863558
     },
     "img_f7b26999c6f8435f": {
       "path": "media/img_f7b26999c6f8435f.png",
