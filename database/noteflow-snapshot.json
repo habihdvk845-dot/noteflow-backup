@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "app": "NoteFlow – Smart Notebook",
-  "exportedAt": "2026-12-04T02:46:01.041Z",
+  "exportedAt": "2026-12-04T02:51:59.702Z",
   "notes": [
     {
       "id": "note_003d36c84b1f4671",
@@ -88,7 +88,7 @@
       "syncStatus": "synced",
       "noteDate": "2026-12-02",
       "createdAt": 1796206384280,
-      "updatedAt": 1796317609214,
+      "updatedAt": 1796352473954,
       "deletedAt": null,
       "photoExportPreset": {
         "fileNamePattern": "Fiona Galladge",
@@ -351,7 +351,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207394196,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_11858f1983544c1c",
@@ -378,7 +378,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207005371,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_12b11ab709f0472a",
@@ -393,7 +393,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796206964892,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_13ccd45862f54b3b",
@@ -423,7 +423,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207394195,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_144377473b4c4e6c",
@@ -450,7 +450,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207539067,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_15871a3db4274430",
@@ -519,7 +519,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207050071,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_1e4449cdbf19424c",
@@ -573,7 +573,7 @@
       "imageHeight": 2390,
       "isMarked": false,
       "createdAt": 1796206466786,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_220c673f99fd43ae",
@@ -597,7 +597,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207433757,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_2333c025f1224eb5",
@@ -732,7 +732,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206964893,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_31531404c00e4767",
@@ -762,7 +762,7 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796206929016,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_32c3b9d1345247a2",
@@ -777,7 +777,7 @@
       "imageHeight": 1536,
       "isMarked": false,
       "createdAt": 1796207210058,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_335a1092890243b8",
@@ -834,7 +834,7 @@
       "imageHeight": 1536,
       "isMarked": false,
       "createdAt": 1796207712804,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_3592ea1522ed4296",
@@ -861,7 +861,7 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796207598621,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_372b6c54ec9e4794",
@@ -1035,7 +1035,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207433756,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_42ef0657364540ed",
@@ -1236,7 +1236,7 @@
       "imageHeight": 1696,
       "isMarked": false,
       "createdAt": 1796207265332,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_57d1cef64f024719",
@@ -1350,7 +1350,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206522280,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_65764c085be94c3e",
@@ -1404,7 +1404,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207570117,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_66753e1526f1451a",
@@ -1443,7 +1443,7 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796206634437,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_6ab26b8cb20b437f",
@@ -1455,7 +1455,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207062725,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_6b3bec8038c34ee8",
@@ -1470,7 +1470,7 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796207062724,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_6d8c1b05397440ee",
@@ -1590,7 +1590,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207265333,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_7c242a9a765b4759",
@@ -1602,7 +1602,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207362091,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_7c3f16e9ace04277",
@@ -1653,7 +1653,7 @@
       "align": "left",
       "isMarked": true,
       "createdAt": 1796207503130,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_8424d129f8244339",
@@ -1707,7 +1707,7 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796206522279,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_8675f4ef19464558",
@@ -1791,7 +1791,7 @@
       "imageHeight": 2048,
       "isMarked": false,
       "createdAt": 1796207050070,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_91b0f4e732bd4eba",
@@ -1821,7 +1821,7 @@
       "imageHeight": 1696,
       "isMarked": false,
       "createdAt": 1796207285103,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_937ef198131e47a6",
@@ -1858,9 +1858,9 @@
       "order": 43,
       "content": "A Summerlin backyard in Nevada could accommodate considerably more than the traditional desert movie night.\n\nA large outdoor movie screen overlooks six marked golf cart parking spaces built for local cart-path commuters, with a small concession stand positioned beside the gate.\n\nThe setup raises a real Nevada neighborhood question - does a backyard screening become a commercial theater requiring a state business license and Southern Nevada Health District approval once the homeowner starts charging for popcorn?\n",
       "align": "left",
-      "isMarked": true,
+      "isMarked": false,
       "createdAt": 1796207712805,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_956a6b55e3de4da1",
@@ -1935,7 +1935,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206466787,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_9d0c1b4c10ba434b",
@@ -1950,7 +1950,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796207362090,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_9ded24ebb27c44ee",
@@ -1980,7 +1980,7 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207503129,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_a33b3f8489cb49eb",
@@ -2019,7 +2019,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206438477,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_a60a18ef42134dde",
@@ -2073,7 +2073,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206486462,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_a75cff662d214530",
@@ -2163,7 +2163,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207598622,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_bc05b0c1a6794799",
@@ -2178,7 +2178,7 @@
       "imageHeight": 2048,
       "isMarked": false,
       "createdAt": 1796206438476,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_bc0d1166c82948b8",
@@ -2208,7 +2208,7 @@
       "imageHeight": 1792,
       "isMarked": false,
       "createdAt": 1796206486461,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_bc32c6e11ced4742",
@@ -2235,7 +2235,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207539068,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_bd7566f4a840406b",
@@ -2265,7 +2265,7 @@
       "imageHeight": 2304,
       "isMarked": false,
       "createdAt": 1796206980461,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_bfea0d701f6f472b",
@@ -2352,7 +2352,7 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207005370,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_cbab622d6887418f",
@@ -2481,7 +2481,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206634438,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_d7fe4a1e36f64fc8",
@@ -2529,7 +2529,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796207210059,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_db87be11efc74cf0",
@@ -2553,7 +2553,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206929017,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_df674a2dceab4465",
@@ -2622,7 +2622,7 @@
       "align": "left",
       "isMarked": false,
       "createdAt": 1796206980462,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_e56c199e8d694409",
@@ -2706,7 +2706,7 @@
       "imageHeight": 2400,
       "isMarked": false,
       "createdAt": 1796207570116,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_ebbdbf65fdb24da0",
@@ -2886,7 +2886,7 @@
       "align": "left",
       "isMarked": true,
       "createdAt": 1796207285104,
-      "updatedAt": 1796317609214
+      "updatedAt": 1796352473954
     },
     {
       "id": "blk_fe12a5f444b841e7",
@@ -5027,7 +5027,7 @@
       "sizeBytes": 145590,
       "storagePath": "github:media/img_ab2d3bb5023c408d.webp",
       "originalImageId": "img_82a384a05364437c",
-      "uploadStatus": "local-only",
+      "uploadStatus": "uploaded",
       "createdAt": 1796317669043,
       "updatedAt": 1796317669043,
       "deletedAt": null
@@ -5828,7 +5828,7 @@
     "githubBackupDisconnected": false,
     "language": "en",
     "createdAt": 1796127069988,
-    "updatedAt": 1796318085464
+    "updatedAt": 1796352711058
   },
   "mediaIndex": {
     "img_0049fafc41d04414": {
